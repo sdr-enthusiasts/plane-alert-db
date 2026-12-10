@@ -48,7 +48,7 @@ A second version of each of the above lists contains up to 4 image links per air
 -   [plane-alert-pol-images.csv](plane-alert-pol-images.csv)
 -   [plane-alert-gov-images.csv](plane-alert-gov-images.csv)
 
-Note, we used to create a seperate list, `plane-alert-twitter-blocked.csv`, for use with Planefence's Twitter posting functionality. This list would prevent certain aircraft from being posted to Twitter in an attempt to keep the posting bot account from being banned. Since Twitter has now made it all but impossible for users to make bots for free, we've stopped creating this list.
+Note, we used to create a separate list, `plane-alert-twitter-blocked.csv`, for use with Planefence's Twitter posting functionality. This list would prevent certain aircraft from being posted to Twitter in an attempt to keep the posting bot account from being banned. Since Twitter has now made it all but impossible for users to make bots for free, we've stopped creating this list.
 
 This [Dashboard](https://lookerstudio.google.com/reporting/46ff4328-09d3-4e65-ab5a-bd2ba27a18fd) contains details of the [main](https://github.com/sdr-enthusiasts/plane-alert-db/blob/main/plane-alert-db.csv) list.
 
@@ -157,14 +157,13 @@ This is not intended to be a definitive list, especially when it comes to aircra
 
 This data has been gathered from far too many sources to mention, but some sites have been _really_ useful:
 
--   <https://github.com/iatacodes/whatisflying-db>
 -   <https://github.com/The-CFR-Project/whatisflying-db>
 -   <https://www.flightdb.net/index.php>
 -   <http://www.rotorspot.nl/>
 -   <http://www.dtvmovements.co.uk/>
 -   <http://www.ads-b.nl/>
 -   <https://www.live-military-mode-s.eu/>
--   <https://dictatoralert.org/>
+-   <http://dictatoralert.org/>
 -   <http://www.j-hangarspace.jp/>
 -   <https://scramble.nl/>
 -   <https://www.foxtrotcharlie.ovh/>
