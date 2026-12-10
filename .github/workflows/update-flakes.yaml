@@ -16,7 +16,7 @@ jobs:
       flake-inputs: ${{ steps.get-flake-inputs.outputs.flake-inputs }}
 
     steps:
-      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           sparse-checkout: flake.lock
           persist-credentials: false
@@ -36,13 +36,13 @@ jobs:
       matrix: ${{ fromJson(needs.get-flake-inputs.outputs.flake-inputs) }}
 
     steps:
-      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           persist-credentials: false
           ref: main
 
-      - uses: DeterminateSystems/nix-installer-action@c5a866b6ab867e88becbed4467b93592bce69f8a # v21
+      - uses: DeterminateSystems/nix-installer-action@3138316df39ed29be04236d7ffc686fa525866aa # v23
         with:
           extra-conf: accept-flake-config = true
 
@@ -51,7 +51,7 @@ jobs:
           git config --global user.email "noreply@github.com"
           git config --global user.name "github[bot]"
 
-      - uses: fredsystems/flake-update-action@76d4f6b1d4d924c9ff073075b685d96474fb87f2 # v3.0.4
+      - uses: fredsystems/flake-update-action@875a074d7d1822940dddd7c3b5518c662e623e95 # v3.2.1
         with:
           dependency: ${{ matrix.flake }}
           pull-request-token: ${{ secrets.PAT }}

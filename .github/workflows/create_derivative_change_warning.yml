@@ -17,10 +17,10 @@ jobs:
     if: github.event.workflow_run.event == 'pull_request'
     steps:
       - name: Checkout
-        uses: actions/checkout@v7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Download artifact
-        uses: dawidd6/action-download-artifact@v28
+        uses: dawidd6/action-download-artifact@a92c7ae74cf1df8810783758581e485ac3aaa309 # v28
         with:
           name: check_derivatives_change
           workflow: check_derivatives_change.yml
@@ -43,7 +43,7 @@ jobs:
           } >> "${GITHUB_ENV}"
       - name: Post derivative databases change warning
         if: steps.changed.outputs.derivative_files_changed == 'true'
-        uses: thollander/actions-comment-pull-request@v3.0.1
+        uses: thollander/actions-comment-pull-request@24bffb9b452ba05a4f3f77933840a6a841d1b32b # v3.0.1
         with:
           message: |
             ${{ env.WARNING_MSG }}
