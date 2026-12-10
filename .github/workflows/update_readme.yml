@@ -10,13 +10,12 @@ on:
       - "scripts/update_readme.py"
       - "readme.mustache"
       - "!plane-alert-db.csv"
-      - "!plane-alert-ukraine.csv"
       - "!plane_images.csv"
       - "!scripts/create_db_derivatives.py"
 
 jobs:
   updateREADME:
-    if: github.repository == 'sdr-enthusiasts/plane-alert-db' || ${{ vars.CREATE_DERIVATIVES }}
+    if: github.repository == 'sdr-enthusiasts/plane-alert-db' || vars.CREATE_DERIVATIVES == 'true'
     name: Update README.md documentation for Changes
     runs-on: ubuntu-latest
     steps:

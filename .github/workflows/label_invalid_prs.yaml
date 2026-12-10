@@ -31,7 +31,7 @@ jobs:
       - name: Retrieve trigger PR issue number from artifacts
         id: changed
         run: |
-          issue_number=`cat issue_number`
+          issue_number=$(cat issue_number)
           echo "issue_number=${issue_number}" >> "${GITHUB_OUTPUT}"
 
       - name: Add 'invalid' label if trigger PR check failed
