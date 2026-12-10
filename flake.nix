@@ -30,6 +30,9 @@
           inherit system;
           src = ./.;
 
+          # README.md is generated from readme.mustache by scripts/update_readme.py
+          extraExcludes = [ "^README\\.md$" ];
+
           # ── Feature toggles ─────────────────────────────
           check_rust = false;
           check_docker = false;
