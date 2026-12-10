@@ -47,5 +47,5 @@ jobs:
         with:
           message: |
             ${{ env.WARNING_MSG }}
-          comment_tag: execution
-          pr_number: ${{ steps.changed.outputs.issue_number }}
+          comment-tag: execution
+          pr-number: ${{ steps.changed.outputs.issue_number }}
