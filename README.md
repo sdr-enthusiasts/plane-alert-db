@@ -26,19 +26,19 @@ You can search the whole list in your browser at **<https://db.plane-alert.com/>
 
 ## Current Content
 
-There currently are about **17632** unique aircraft in **54** categories found in this repository. This [Dashboard](https://lookerstudio.google.com/reporting/94a654de-8cb5-4e7a-a3e5-e4ce25e47f37) contains details of the main list.
+There currently are about **17659** unique aircraft in **54** categories found in this repository. This [Dashboard](https://lookerstudio.google.com/reporting/94a654de-8cb5-4e7a-a3e5-e4ce25e47f37) contains details of the main list.
 These aircraft are divided into four main databases:
 
--   [plane-alert-db.csv](plane-alert-db.csv) - A list of interesting aircraft with tags, categories and links. (17632)
+-   [plane-alert-db.csv](plane-alert-db.csv) - A list of interesting aircraft with tags, categories and links. (17659)
 -   [plane-alert-pia.csv](plane-alert-pia.csv): A list that contains PIA planes. (94)
 -   [plane_images.csv](plane_images.csv): A accompanying list that contains aircraft images. (12318)
 
 Based on these main databases, several derivative databases are created using a [GitHub action](https://github.com/sdr-enthusiasts/plane-alert-db/actions/workflows/create_db_derivatives.yaml):
 
--   [plane-alert-civ.csv](plane-alert-civ.csv) - Civilian Registered Aircraft, includes Historic and Distinctive. (4702)
--   [plane-alert-mil.csv](plane-alert-mil.csv) - Military Only. (9882)
+-   [plane-alert-civ.csv](plane-alert-civ.csv) - Civilian Registered Aircraft, includes Historic and Distinctive. (4704)
+-   [plane-alert-mil.csv](plane-alert-mil.csv) - Military Only. (9906)
 -   [plane-alert-pol.csv](plane-alert-pol.csv) - Police Forces. (1029)
--   [plane-alert-gov.csv](plane-alert-gov.csv) - Governments, Gov Agencies and Dictators. (2019)
+-   [plane-alert-gov.csv](plane-alert-gov.csv) - Governments, Gov Agencies and Dictators. (2020)
 
 A second version of each of the above lists contains up to 4 image links per aircraft. These lists are created in [GitHub action](https://github.com/sdr-enthusiasts/plane-alert-db/actions/workflows/create_db_derivatives.yaml) using the [plane_images.csv](plane_images.csv) database. **Please consider this experimental, do not come to rely on any of the image links**
 
@@ -60,7 +60,7 @@ Think of categories like groups, with similar or related aircraft listed togethe
 |--------|-----------|----:|
 |Aerial Firefighter|Firefighting Aircraft|357|
 |Aerobatic Teams|Red Arrows, Blue Angels, etc.|93|
-|Army Air Corps|UK Army Air Corps, mainly Helicopters|99|
+|Army Air Corps|UK Army Air Corps, mainly Helicopters|110|
 |As Seen on TV|Companies and Brands|500|
 |Big Hello|Large Helicopters (sic)|106|
 |Bizjets|Fancy pants planes for fancy pants people|66|
@@ -74,19 +74,19 @@ Think of categories like groups, with similar or related aircraft listed togethe
 |Don't you know who I am?|Famous People. I was going to say notable, but I'll go with Famous|81|
 |Flying Doctors|Air Ambulance and Medical Flights|841|
 |Football|Actual, Aussie Rules or American. We don't discriminate.|22|
-|GAF|Aircraft of the German Air Force|417|
+|GAF|Aircraft of the German Air Force|419|
 |Gas Bags|Would you like to ride in my beautiful balloon?|14|
-|Governments|Aircraft registered to Governments|273|
+|Governments|Aircraft registered to Governments|274|
 |Gunship|Brrrrrrrrrrrrrrrrrrrt|265|
-|Hired Gun|Why do the dirty work when someone else can do it for you?|334|
+|Hired Gun|Why do the dirty work when someone else can do it for you?|336|
 |Historic|It's older than I am and most likely has a prop.|579|
 |Jesus he Knows me|Aircraft owned and operated by religious organisations|24|
 |Joe Cool|Cool Planes. Or at least I think they are cool.|264|
 |Jump Johnny Jump|de Havilland Chipmunks. Air Cadets of a certain age will understand.|388|
 |Nuclear|Nuclear Emergency Support Team etc.|19|
 |Oligarch|I made this money all by myself.|39|
-|Other Air Forces|Air Force aircraft that are not GAF, RAF, or USAF|2419|
-|Other Navies|Navy Aircraft that are not Royal Navy Fleet Air Arm or United States Navy|202|
+|Other Air Forces|Air Force aircraft that are not GAF, RAF, or USAF|2428|
+|Other Navies|Navy Aircraft that are not Royal Navy Fleet Air Arm or United States Navy|204|
 |Oxcart|Intelligence gathering aircraft|772|
 |Papers Please|Immigration enforcement aircraft. The documented kind.|333|
 |Perfectly Serviceable Aircraft|Why do you keep jumping out of a Perfectly Serviceable Aircraft aka Skydiving planes|75|

@@ -197,6 +197,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 06414C,5N-EMS,NEMA Air Ambulance,Cessna Citation Sovereign,C680,Civ,Air Ambo,Medical Evac,Saving Lives,Flying Doctors,https://tinyurl.com/4ejj7wkk
 0641CC,5N-RRS,Nigerian Police Air Wing,AS350 Squirrel,AS50,Pol,Police Squad,You Aint Seen Me Right,Copper Chopper,Police Forces,https://www.npf.gov.ng/units/airwing.php
 0641E1,5N-FGZ,Nigerian Air Force,Bombardier Challenger 605,CL60,Mil,Bizjet,Must Be Nice,Lads from Lagos,Other Air Forces,https://en.wikipedia.org/wiki/Nigerian_Air_Force
+06435D,5N-FGY,Nigerian Air Force,Bombardier Global 7500,GL7T,Gov,Nigeria,Lads From Lagos,Government,Governments,https://en.wikipedia.org/wiki/Nigeria
 06804E,5X-UGF,Government of Uganda,Gulfstream G550,GLF5,Gov,Must Be Nice,Yoweri Museveni,Government,Governments,https://en.wikipedia.org/wiki/Politics_of_Uganda
 068097,5X-PEF,Ugandan Police,Piaggio P-180 Avanti EVO,P180,Pol,Pusher Prop,Police Squad,The Cops,Police Forces,https://www.upf.go.ug
 06A001,A7-HHK,Qatar Amiri Flight,Airbus A340-211,A342,Gov,Dictator Alert,Tamim bin Hamad Al Thani,President4Life,Dictator Alert,https://data.dictatoralert.org/dictatorships
@@ -246,6 +247,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 06A27B,A7-MAN,Qatar Emiri Air Force,Boeing C-17A Globemaster III,C17,Mil,Wrong Turn at Albuquerque,Globemaster,Cargo,Other Air Forces,https://w.wiki/4ntJ
 06A27C,A7-MAO,Qatar Emiri Air Force,Boeing C-17A Globemaster III,C17,Mil,Wrong Turn at Albuquerque,Globemaster,Cargo,Other Air Forces,https://w.wiki/4ntJ
 06A27D,A7-MAP,Qatar Emiri Air Force,Boeing C-17A Globemaster III,C17,Mil,Wrong Turn at Albuquerque,Globemaster,Cargo,Other Air Forces,https://w.wiki/4ntJ
+06A28C,A7-MAX,Qatar Emiri Air Force,Dassault Falcon 2000LXS,F2TH,Mil,Bizjet,Must Be Nice,Emiri,Other Air Forces,https://w.wiki/4ntJ
 06A2C3,A7-HHF,Qatar Amiri Flight,Boeing 747-BBJ,B748,Gov,Dictator Alert,Tamim bin Hamad Al Thani,President4Life,Dictator Alert,https://data.dictatoralert.org/dictatorships
 06A36E,A7-CHG,Qatar Executive,Gulfstream Aerospace G700,GA7C,Civ,Man Made Climate Change,Private Airline,Climate Crisis,Bizjets,https://www.qatarexec.com.qa
 06E01A,9XR-OG,Government of Rwanda,Mil Mi-17-1V,MI8,Gov,Rwanda,Paul Kagame,Government,Governments,https://www.gov.rw
@@ -1441,6 +1443,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 33F10E,MM81597,Italian Navy,NH Industries SH90A,NH90,Mil,ASW,Search And Rescue,Marina Militare,Other Navies,https://w.wiki/4tNh
 33F9DF,MM81601,Italian Navy,NH Industries SH90A,NH90,Mil,ASW,Search And Rescue,Marina Militare,Other Navies,https://w.wiki/4tNh
 33FC61,MM62338,Italian Air Force,Piaggio P-180 Avanti EVO,P180,Mil,VIP,Must Be Nice,Virtute Siderum Tenus,Other Air Forces,https://w.wiki/B6Wo
+33FCA2,MM62346,Italian Air Force,Gulfstream G650ER,GLF6,Mil,VIP,Must Be Nice,Virtute Siderum Tenus,Other Air Forces,https://w.wiki/B6Wo
 33FCA3,MM62345,Italian Air Force,Gulfstream G650,GLF6,Mil,VIP,Must Be Nice,Virtute Siderum Tenus,Other Air Forces,https://w.wiki/B6Wo
 33FCA4,MM62344,Italian Air Force,Gulfstream G650,GLF6,Mil,VIP,Must Be Nice,Virtute Siderum Tenus,Other Air Forces,https://w.wiki/B6Wo
 33FCAA,MM62337,Italian Air Force,Piaggio P-180 Avanti EVO,P180,Mil,VIP,Must Be Nice,Virtute Siderum Tenus,Other Air Forces,https://w.wiki/B6Wo
@@ -1522,6 +1525,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 33FFE1,MM62195,Italian Air Force,Lockheed C-130J Hercules,C30J,Mil,Tactical Airlift,Chonky Boy,Virtute Siderum Tenus,Other Air Forces,https://w.wiki/B6Wo
 33FFE3,MM62193,Italian Air Force,Lockheed C-130J-30 Hercules,C30J,Mil,Tactical Airlift,Chonky Boy,Virtute Siderum Tenus,Other Air Forces,https://w.wiki/B6Wo
 33FFE5,MM62191,Italian Air Force,Lockheed C-130J-30 Hercules,C30J,Mil,Tactical Airlift,Chonky Boy,Virtute Siderum Tenus,Other Air Forces,https://w.wiki/B6Wo
+33FFEA,MM62186,Italian Air Force,Lockheed C-130J Hercules,C30J,Mil,Tactical Airlift,Chonky Boy,Virtute Siderum Tenus,Other Air Forces,https://w.wiki/B6Wo
 33FFEF,MM62181,Italian Air Force,Lockheed C-130J Hercules,C30J,Mil,Tactical Airlift,Chonky Boy,Virtute Siderum Tenus,Other Air Forces,https://w.wiki/B6Wo
 33FFF0,MM62180,Italian Air Force,Lockheed C-130J Hercules,C30J,Mil,Tactical Airlift,Chonky Boy,Virtute Siderum Tenus,Other Air Forces,https://w.wiki/B6Wo
 33FFF1,MM62179,Italian Air Force,Lockheed C-130J Hercules,C30J,Mil,Tactical Airlift,Chonky Boy,Virtute Siderum Tenus,Other Air Forces,https://w.wiki/B6Wo
@@ -1531,6 +1535,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 33FFFB,MM62029,Italian Air Force,Dassault Falcon 50,FA50,Gov,Italy,Mario Draghi,Government,Governments,https://en.wikipedia.org/wiki/Government_of_Italy
 33FFFE,MM62026,Italian Air Force,Dassault Falcon 50,FA50,Gov,Italy,Mario Draghi,Government,Governments,https://en.wikipedia.org/wiki/Government_of_Italy
 341390,T.18-1,Spanish Air Force,Dassault Falcon 900,F900,Mil,VIP Transport,Bizjet,Through Hardships To The Stars,Other Air Forces,https://w.wiki/4nrY
+341391,T.18-2,Spanish Air Force,Dassault Falcon 900,F900,Mil,VIP Transport,Bizjet,Through Hardships To The Stars,Other Air Forces,https://w.wiki/4nrY
 341518,T.21-02,Spanish Air Force,CASA C-295 M,C295,Mil,Tactical Airlift,Military Transport,Through Hardships To The Stars,Other Air Forces,https://w.wiki/4nrY
 341581,T.21-03,Spanish Air Force,CASA C-295 M,C295,Mil,Tactical Airlift,Military Transport,Through Hardships To The Stars,Other Air Forces,https://w.wiki/4nrY
 34158A,T.21-05,Spanish Air Force,CASA C-295 M,C295,Mil,Tactical Airlift,Military Transport,Through Hardships To The Stars,Other Air Forces,https://w.wiki/4nrY
@@ -1594,6 +1599,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 354556,T.22-2,Spanish Air Force,Airbus A310-304,A310,Gov,Spain,Pedro Sanchez,Government,Governments,https://www.lamoncloa.gob.es/lang/en/Paginas/index.aspx
 354641,UD.14-03,Spanish Air Force,Bombardier CL-415 T,CL2T,Gov,Super Scooper,Air Attack,Wildfire,Aerial Firefighter,https://en.wikipedia.org/wiki/Spanish_Air_Force
 356341,T.24-01,Spanish Air Force,Airbus A330-202-MRTT,A332,Mil,Air2Air,Refuel,Through Hardships To The Stars,Other Air Forces,https://w.wiki/4nrY
+356343,TK.24-03,Spanish Air Force,Airbus A330-202-MRTT,A332,Mil,Air2Air,Refuel,Through Hardships To The Stars,Other Air Forces,https://w.wiki/4nrY
 380B1A,F-WWCH,French Air Force,Airbus A330-243-MRTT Phénix,A332,Mil,Air2Air,Tanker,Armee De Lair,Other Air Forces,https://www.defense.gouv.fr/english/air
 3821E9,F-BIPJ,Private,Morane-Saulnier MS.505 Criquet,F156,Civ,Liason,Highwing,STOL,Historic,https://en.wikipedia.org/wiki/Morane-Saulnier
 383478,F-BNDY,French Army,Piper PA-18 Super Cub,PA18,Mil,Ou Sont Les Bagages,Armee De Terre,STOL,Toy Soldiers,https://www.defense.gouv.fr/terre
@@ -1680,6 +1686,8 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 399675,F-HFTV,Aero Sotravia,B200 Super King Air,BE20,Civ,Television Relay,Tour De France,Thermal Survey,Dogs with Jobs,https://tinyurl.com/yckkhdny
 3998ED,F-HGHN,French Navy,Eurocopter AS365 Dauphin,AS65,Mil,Etre Marin,Vive La France,Honour Homeland Valour Discipline,Other Navies,https://www.etremarin.fr
 399E61,F-HHTB,RTE Reseau de Transport D Electricite,Eurocopter EC135 T3,EC35,Civ,Overload,Poweline Inspection,Wichita Lineman,Dogs with Jobs,https://w.wiki/4xQj
+39A407,F-HJAH,French Navy,Pilatus PC-24,PC24,Mil,Etre Marin,Vive La France,Honour Homeland Valour Discipline,Other Navies,https://www.etremarin.fr
+39A408,F-HJAI,French Navy,Pilatus PC-24,PC24,Mil,Etre Marin,Vive La France,Honour Homeland Valour Discipline,Other Navies,https://www.etremarin.fr
 39A529,F-HJJJ,JCDecaux Group,Dassault Falcon 900LX,F900,Civ,Advertising,Billboards,Street Furniture,As Seen on TV,https://en.wikipedia.org/wiki/JCDecaux
 39AD86,F-HLMG,French Air Force,Airbus A340-212,A342,Mil,Troop Transport,Ou Sont Les Bagages,Armee De Lair,Other Air Forces,https://www.defense.gouv.fr/english/air
 39ADEC,F-HLPM,Michelin Air Services,Dassault Falcon 2000LXS,F2TH,Civ,Bibendum,Tyres,Michelin Guide,As Seen on TV,https://en.wikipedia.org/wiki/Michelin
@@ -2108,11 +2116,14 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 3B77E8,F-RADC,French Air Force,Airbus A310-304,A310,Mil,Troop Transport,Ou Sont Les Bagages,Armee De Lair,Other Air Forces,https://www.defense.gouv.fr/english/air
 3B77EB,147,French Air Force,SOCATA TBM 700A,TBM7,Mil,Flight Test,Vive La France,Armee De Lair,Other Air Forces,https://www.defense.gouv.fr/english/air
 3B77EC,146,French Air Force,SOCATA TBM 700A,TBM7,Mil,Flight Test,Vive La France,Armee De Lair,Other Air Forces,https://www.defense.gouv.fr/english/air
+3B77ED,131,French Air Force,SOCATA TBM 700A,TBM7,Mil,Flight Test,Vive La France,Armee De Lair,Other Air Forces,https://www.defense.gouv.fr/english/air
 3B77EF,125,French Air Force,SOCATA TBM 700A,TBM7,Mil,Flight Test,Vive La France,Armee De Lair,Other Air Forces,https://www.defense.gouv.fr/english/air
 3B77F1,111,French Air Force,SOCATA TBM 700A,TBM7,Mil,Flight Test,Vive La France,Armee De Lair,Other Air Forces,https://www.defense.gouv.fr/english/air
+3B77F8,93,French Air Force,SOCATA TBM 700A,TBM7,Mil,Flight Test,Vive La France,Armee De Lair,Other Air Forces,https://www.defense.gouv.fr/english/air
 3B77FB,F-RADA,French Air Force,Airbus A310-304,A310,Mil,Troop Transport,Ou Sont Les Bagages,Armee De Lair,Other Air Forces,https://www.defense.gouv.fr/english/air
 3B77FC,F-RADB,French Air Force,Airbus A310-304,A310,Mil,Troop Transport,Ou Sont Les Bagages,Armee De Lair,Other Air Forces,https://www.defense.gouv.fr/english/air
 3B77FD,F-RAXI,French Air Force,SOCATA TBM 700A,TBM7,Mil,Flight Test,Vive La France,Armee De Lair,Other Air Forces,https://www.defense.gouv.fr/english/air
+3B77FE,104,French Air Force,SOCATA TBM 700A,TBM7,Mil,Flight Test,Vive La France,Armee De Lair,Other Air Forces,https://www.defense.gouv.fr/english/air
 3B77FF,F-RAXK,French Air Force,SOCATA TBM 700A,TBM7,Mil,Flight Test,Vive La France,Armee De Lair,Other Air Forces,https://www.defense.gouv.fr/english/air
 3B7B20,F-ZBGQ,French Customs,B350 Super King Air,B350,Gov,Border Patrol,Coastguard,Search And Rescue,Coastguard,https://www.douane.gouv.fr
 3B7B21,F-ZBGP,French Customs,B350 Super King Air,B350,Gov,Eye In The Sky,Customs,Search And Rescue,Coastguard,https://www.douane.gouv.fr
@@ -2740,6 +2751,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 3F47F3,31+43,German Air Force,Eurofighter Typhoon,EUFI,Mil,Delta Wing,Danger Zone,Luftwaffe,GAF,https://w.wiki/Dfbp
 3F4833,????,German Air Force,Eurofighter Typhoon,EUFI,Mil,Delta Wing,Danger Zone,Luftwaffe,GAF,https://w.wiki/Dfbp
 3F4857,30+68,German Air Force,Eurofighter Typhoon,EUFI,Mil,Delta Wing,Danger Zone,Luftwaffe,GAF,https://w.wiki/Dfbp
+3F49B6,98+01,German Air Force,Pilatus PC-12 47,PC12,Mil,,,Luftwaffe,GAF,https://w.wiki/Dfbp
 3F49E6,54+23,German Air Force,Airbus Military A400M Atlas C1,A400,Mil,Luftbrucke,Cargo,Luftwaffe,GAF,https://w.wiki/Dfbp
 3F4BA0,31+12,German Air Force,Eurofighter Typhoon,EUFI,Mil,Delta Wing,Danger Zone,Luftwaffe,GAF,https://w.wiki/Dfbp
 3F4BA9,54+20,German Air Force,Airbus Military A400M Atlas C1,A400,Mil,Luftbrucke,Cargo,Luftwaffe,GAF,https://w.wiki/Dfbp
@@ -2791,6 +2803,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 3F6006,60+06,German Navy,Lockheed P-3C CUP Orion,P3,Mil,Maritime Patrol,Anti Submarine Warfare,Deutsche Marine,Other Navies,https://w.wiki/4meM
 3F6007,60+07,German Navy,Lockheed P-3 Orion,P3,Mil,One Ping Only Vasily,Eye In The Sky,Anti Submarine Warfare,Distinctive,https://en.wikipedia.org/wiki/Lockheed_P-3_Orion
 3F6008,60+08,German Navy,Lockheed P-3C CUP Orion,P3,Mil,Maritime Patrol,Anti Submarine Warfare,Deutsche Marine,Other Navies,https://w.wiki/4meM
+3F6087,14+30,German Air Force,Bombardier Global 6000,GLEX,Mil,Bizjet,VIP,Luftwaffe,GAF,https://w.wiki/Dfbp
 3F60AA,30+20,German Air Force,Eurofighter Typhoon,EUFI,Mil,Delta Wing,Danger Zone,Luftwaffe,GAF,https://w.wiki/Dfbp
 3F61AA,54+36,German Air Force,Airbus Military A400M Atlas C1,A400,Mil,Luftbrucke,Cargo,Luftwaffe,GAF,https://w.wiki/Dfbp
 3F6219,54+31,German Air Force,Airbus Military A400M Atlas C1,A400,Mil,Luftbrucke,Cargo,Luftwaffe,GAF,https://w.wiki/Dfbp
@@ -3935,6 +3948,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 407CB6,G-CMCT,Private,Magni Gyro M-16 Tandem Trainer,MM16,Civ,Little Nellie,Gyrocopter,Nope Mobile,You came here in that thing?,https://youtu.be/xFozWDLne7c
 407CBF,G-LNCC,Linc and Notts Air Ambulance,AgustaWestland AW.169,A169,Civ,Air Ambo,Medical Evac,Saving Lives,Flying Doctors,https://www.ambucopter.org.uk/
 407D81,G-DKNC,Draken Europe,Aero L-159A ALCA,L159,Civ,Aggressor Squadron,Callsign Viper,Broke The Hard Deck,Hired Gun,https://w.wiki/AyWb
+407D83,G-DKND,Draken Europe,Aero L-159E Honey Badger,L159,Civ,Aggressor Squadron,Callsign Viper,Broke The Hard Deck,Hired Gun,https://w.wiki/AyWb
 407D8F,G-ZAHS,Government of the United Kingdom,Dassault Falcon 900LX,F900,Gov,VIP Transport,Governments,,RAF,https://en.wikipedia.org/wiki/Air_transport_of_the_British_royal_family_and_government
 407D90,G-ZABH,Government of the United Kingdom,Dassault Falcon 900LX,F900,Gov,VIP Transport,Governments,,RAF,https://en.wikipedia.org/wiki/Air_transport_of_the_British_royal_family_and_government
 407DCA,G-HMGC,HM Coastguard,Beech King Air 200,BE20,Gov,Border Patrol,Search And Rescue,Mae West,Coastguard,https://en.wikipedia.org/wiki/Her_Majesty%27s_Coastguard
@@ -3949,6 +3963,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 4081FA,G-XXEE,The Kings Helicopter flight,AgustaWestland AW.139,A139,Gov,Fred and Gladys,The King,Red Carpet,Royal Aircraft,https://en.wikipedia.org/wiki/Charles_III
 40831D,G-DKNO,Draken Europe,Aero Vodochody L-159E Honey Badger,L159,Civ,Aggressor Squadron,Callsign Viper,Broke The Hard Deck,Hired Gun,https://w.wiki/AyWb
 40831E,G-DKNN,Draken Europe,Aero Vodochody L-159E Honey Badger,L159,Civ,Aggressor Squadron,Callsign Viper,Broke The Hard Deck,Hired Gun,https://w.wiki/AyWb
+40831F,G-DKNT,Draken Europe,Aero L-159E Honey Badger,L159,Civ,Aggressor Squadron,Callsign Viper,Broke The Hard Deck,Hired Gun,https://w.wiki/AyWb
 4176E2,2,Myanmar Air Force,Fokker F70,F70,Mil,Military Coup,Free And Fair Elections,Genocide,Other Air Forces,https://w.wiki/4myZ
 41CE02,G-BSAH,Gama Aviation,BN Islander R1,BN2P,Civ,Surveillance,Eye In The Sky,Covert,Oxcart,https://www.gamaaviation.com/special-mission-2
 424059,VP-BNZ,Gazpromavia,Boeing 737NG-BBJ,B737,Civ,Man Made Climate Change,Boeing Business Jet,Climate Crisis,Climate Crisis,https://xkcd.com/1732/
@@ -4688,14 +4703,25 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 43C92B,ZM497,Royal Air Force,Airbus Jupiter HT1,EC45,Mil,L-Plate,Training Wheels,Chopper,Watch Me Fly,https://w.wiki/4mcw
 43C92C,ZM498,Royal Air Force,Airbus Jupiter HT1,EC45,Mil,L-Plate,Training Wheels,Chopper,Watch Me Fly,https://w.wiki/4mcw
 43C92D,ZM499,Royal Air Force,Airbus Jupiter HT1,EC45,Mil,L-Plate,Training Wheels,Chopper,Watch Me Fly,https://w.wiki/4mcw
+43C92F,ZM701,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
 43C932,ZM704,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
 43C933,ZM705,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
 43C937,ZM709,Army Air Corps,Westland WAH-64D Apache AH1,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Longbow,Army Air Corps,http://torinak.com/qaop#!tomahawk
 43C93A,ZM712,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
 43C93C,ZM714,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
+43C93E,ZM716,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
+43C941,ZM719,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
 43C942,ZM720,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
+43C948,ZM726,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
+43C94A,ZM728,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
 43C952,ZM736,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
+43C954,ZM738,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
+43C955,ZM739,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
+43C957,ZM741,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
+43C958,ZM742,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
+43C959,ZM743,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
 43C95A,ZM744,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
+43C95C,ZM746,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
 43C960,ZB131,Qatar Emiri Air Force,British Aerospace Hawk Mk167,HAWK,Mil,Joint Hawk Training Squadron,Jet Trainer,Do A Barrel Roll,Other Air Forces,https://w.wiki/4ntJ
 43C961,ZB132,Qatar Emiri Air Force,British Aerospace Hawk Mk167,HAWK,Mil,Joint Hawk Training Squadron,Jet Trainer,Do A Barrel Roll,Other Air Forces,https://w.wiki/4ntJ
 43C962,ZB133,Qatar Emiri Air Force,British Aerospace Hawk Mk167,HAWK,Mil,Joint Hawk Training Squadron,Jet Trainer,Do A Barrel Roll,Other Air Forces,https://w.wiki/4ntJ
@@ -5096,6 +5122,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 45F424,C-168,Royal Danish Air Force,Bombardier Challenger 604,CL60,Mil,Electonic Reccon,Covert,Surveillance,Oxcart,https://w.wiki/4n6X
 45F425,C-172,Royal Danish Air Force,Bombardier Challenger 604,CL60,Mil,Electonic Reccon,Covert,Surveillance,Oxcart,https://w.wiki/4n6X
 45F426,C-215,Royal Danish Air Force,Bombardier Challenger 604,CL60,Mil,Denmark,Mette Frederiksen,Government,Governments,https://en.wikipedia.org/wiki/Denmark
+45F428,B-536,Royal Danish Air Force,Lockheed C-130J-30 Hercules,C30J,Mil,Cargo,Tactical Airlift,The Flying Weapon,Other Air Forces,https://w.wiki/4n6X
 45F429,B-537,Royal Danish Air Force,Lockheed C-130J-30 Hercules,C30J,Mil,Cargo,Tactical Airlift,The Flying Weapon,Other Air Forces,https://w.wiki/4n6X
 45F42A,B-538,Royal Danish Air Force,Lockheed C-130J-30 Hercules,C30J,Mil,Cargo,Tactical Airlift,The Flying Weapon,Other Air Forces,https://w.wiki/4n6X
 45F42B,B-583,Royal Danish Air Force,Lockheed C-130J-30 Hercules,C30J,Mil,Cargo,Tactical Airlift,The Flying Weapon,Other Air Forces,https://w.wiki/4n6X
@@ -17631,30 +17658,3 @@ E90E07,CX-MIA,Uruguay Police,Robinson R44,R44,Pol,Police Squad,Policia,Copper Ch
 E90E0E,CX-MIE,Uruguay Police,Robinson R66,R66,Pol,Police Squad,Policia,Copper Chopper,Police Forces,https://w.wiki/B3LK
 E940FA,FAB-001,Gov of Bolivia,Dassault Falcon 900EX,F900,Gov,Government,Must Be Nice,Free And Fair Elections,Head of State,https://w.wiki/B3LJ
 E940FB,FAB-002,Gov of Bolivia,Dassault Falcon 50,FA50,Gov,Government,Must Be Nice,Free And Fair Elections,Head of State,https://w.wiki/B3LJ
-06435D,5N-FGY,Nigerian Air Force,Bombardier Global 7500,GL7T,Gov,Nigeria,Lads From Lagos,Government,Governments,https://en.wikipedia.org/wiki/Nigeria
-06A28C,A7-MAX,Qatar Emiri Air Force,Dassault Falcon 2000LXS,F2TH,Mil,Bizjet,Must Be Nice,Emiri,Other Air Forces,https://w.wiki/4ntJ
-33FCA2,MM62346,Italian Air Force,Gulfstream G650ER,GLF6,Mil,VIP,Must Be Nice,Virtute Siderum Tenus,Other Air Forces,https://w.wiki/B6Wo
-33FFEA,MM62186,Italian Air Force,Lockheed C-130J Hercules,C30J,Mil,Tactical Airlift,Chonky Boy,Virtute Siderum Tenus,Other Air Forces,https://w.wiki/B6Wo
-341391,T.18-2,Spanish Air Force,Dassault Falcon 900,F900,Mil,VIP Transport,Bizjet,Through Hardships To The Stars,Other Air Forces,https://w.wiki/4nrY
-356343,TK.24-03,Spanish Air Force,Airbus A330-202-MRTT,A332,Mil,Air2Air,Refuel,Through Hardships To The Stars,Other Air Forces,https://w.wiki/4nrY
-39A407,F-HJAH,French Navy,Pilatus PC-24,PC24,Mil,Etre Marin,Vive La France,Honour Homeland Valour Discipline,Other Navies,https://www.etremarin.fr
-39A408,F-HJAI,French Navy,Pilatus PC-24,PC24,Mil,Etre Marin,Vive La France,Honour Homeland Valour Discipline,Other Navies,https://www.etremarin.fr
-3B77ED,131,French Air Force,SOCATA TBM 700A,TBM7,Mil,Flight Test,Vive La France,Armee De Lair,Other Air Forces,https://www.defense.gouv.fr/english/air
-3B77F8,93,French Air Force,SOCATA TBM 700A,TBM7,Mil,Flight Test,Vive La France,Armee De Lair,Other Air Forces,https://www.defense.gouv.fr/english/air
-3B77FE,104,French Air Force,SOCATA TBM 700A,TBM7,Mil,Flight Test,Vive La France,Armee De Lair,Other Air Forces,https://www.defense.gouv.fr/english/air
-3F49B6,98+01,German Air Force,Pilatus PC-12 47,PC12,Mil,,,Luftwaffe,GAF,https://w.wiki/Dfbp
-3F6087,14+30,German Air Force,Bombardier Global 6000,GLEX,Mil,Bizjet,VIP,Luftwaffe,GAF,https://w.wiki/Dfbp
-40831F,G-DKNT,Draken Europe,Aero L-159E Honey Badger,L159,Civ,Aggressor Squadron,Callsign Viper,Broke The Hard Deck,Hired Gun,https://w.wiki/AyWb
-43C92F,ZM701,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
-43C93E,ZM716,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
-43C941,ZM719,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
-43C948,ZM726,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
-43C94A,ZM728,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
-43C954,ZM738,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
-43C955,ZM739,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
-43C957,ZM741,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
-43C958,ZM742,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
-43C959,ZM743,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
-43C95C,ZM746,Army Air Corps,AH-64E Apache,H64,Mil,Brrrrrrrrrrrrrrrrrrrrrrt,Gunship,Guardian,Army Air Corps,http://torinak.com/qaop#!tomahawk
-45F428,B-536,Royal Danish Air Force,Lockheed C-130J-30 Hercules,C30J,Mil,Cargo,Tactical Airlift,The Flying Weapon,Other Air Forces,https://w.wiki/4n6X
-407D83,G-DKND,Draken Europe,Aero L-159E Honey Badger,L159,Civ,Aggressor Squadron,Callsign Viper,Broke The Hard Deck,Hired Gun,https://w.wiki/AyWb
