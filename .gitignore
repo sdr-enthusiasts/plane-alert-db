@@ -10,3 +10,7 @@ james-planes-new-items.csv
 *.code-workspace
 .direnv
 .pre-commit-config.yaml
+
+# check_image_links.py output
+.image_check_cache.jsonl
+image_report.csv
