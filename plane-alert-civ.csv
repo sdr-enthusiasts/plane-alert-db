@@ -158,6 +158,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 34254B,EC-KBC,Christian Ronaldo,Gulfstream G200,GALX,Civ,Jumpers For Goalposts,Golden Boot,Ronaldo,Don't you know who I am?,https://en.wikipedia.org/wiki/Cristiano_Ronaldo
 343359,EC-LBB,Mercadona SA,Gulfstream G200,GALX,Civ,Bizjet,Supermarket,Word Of Mouth,As Seen on TV,https://en.wikipedia.org/wiki/Mercadona
 345595,EC-MSC,Mercadona SA,Bombardier Global 6000,GLEX,Civ,Bizjet,Supermarket,Word Of Mouth,As Seen on TV,https://en.wikipedia.org/wiki/Mercadona
+3455C1,EC-MSY,Iberia,Airbus A330-202,A332,Civ,IAGOS,Atmospheric Research,Climate Research,Dogs with Jobs,https://www.iagos.org/iagos-fleet/
 3821E9,F-BIPJ,Private,Morane-Saulnier MS.505 Criquet,F156,Civ,Liason,Highwing,STOL,Historic,https://en.wikipedia.org/wiki/Morane-Saulnier
 3837DA,F-WWGF,Dassault Aviation,Dassault Falcon 2000LXS,F2TH,Civ,We Make Planes,Jet Fighters,Arms Company,As Seen on TV,https://en.wikipedia.org/wiki/Dassault_Aviation
 38393A,F-WWGL,Dassault Aviation,Dassault Falcon 2000LXS,F2TH,Civ,We Make Planes,Jet Fighters,Arms Company,As Seen on TV,https://en.wikipedia.org/wiki/Dassault_Aviation
@@ -174,6 +175,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 38664C,F-AZSM,Private,DHC-1 Chipmunk 22,DHC1,Civ,Air Experience Flight,Jump Johnny Jump,Air Training Corps,Jump Johnny Jump,https://youtu.be/JMz_gONS8X0
 386691,F-AZUR,Private,DHC-1 Chipmunk 22,DHC1,Civ,Air Experience Flight,Jump Johnny Jump,Air Training Corps,Jump Johnny Jump,https://youtu.be/JMz_gONS8X0
 3866A0,F-AZVA,Private,DHC-1 Chipmunk 22,DHC1,Civ,Air Experience Flight,Jump Johnny Jump,Air Training Corps,Jump Johnny Jump,https://youtu.be/JMz_gONS8X0
+38A6FB,F-WXWB,Airbus SE,Airbus A350-941,A359,Civ,IAGOS,Atmospheric Research,Testbed,Dogs with Jobs,https://www.iagos.org/iagos-fleet/
 38A71B,F-AZXK,Private,Yakovlev Yak-50,YK50,Civ,Do A Barrel Roll,Vashe Zdorovye,Aerobatics,Da Comrade,https://en.wikipedia.org/wiki/Yakovlev_Yak-50_(1975)
 38A77B,F-AZUK,Private,Yakovlev Yak-50,YK50,Civ,Do A Barrel Roll,Vashe Zdorovye,Aerobatics,Da Comrade,https://en.wikipedia.org/wiki/Yakovlev_Yak-50_(1975)
 38AC1B,F-AZKM,Private,North American Rockwell OV-10A Bronco,V10,Civ,Eye In The Sky,Observation,Twin Boom,Joe Cool,http://www.warbirdalley.com/ov10.htm
@@ -204,6 +206,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 395D68,F-GXLI,Airbus Transport Intl,Airbus A330-743L Beluga XL,A337,Civ,Absolute Unit,Beluga XL,Smiley Face,Distinctive,https://en.wikipedia.org/wiki/Airbus_Beluga_XL
 395D69,F-GXLJ,Airbus Transport Intl,Airbus A330-743L Beluga XL,A337,Civ,Absolute Unit,Beluga XL,Smiley Face,Distinctive,https://en.wikipedia.org/wiki/Airbus_Beluga_XL
 396121,F-GYJB,Private,Lindstrand LBL.120A Hot Air Balloon,BALL,Civ,Up Up And Away,Hot Air Balloon,Thank You Montgolfier Brothers,Gas Bags,https://youtu.be/5akEgsZSfhg
+39644E,F-GZCO,Air France,Airbus A330-203,A332,Civ,IAGOS,Atmospheric Research,Climate Research,Dogs with Jobs,https://www.iagos.org/iagos-fleet/
 3981A4,F-HANE,Oyonnair,Piaggio P-180 Avanti II,P180,Civ,Pusher Prop,Canards,How Does It Fly,Bizjets,https://w.wiki/9wfg
 3982A5,F-HAVF,Aviation Defence Service,BAE Jetstream 41,JS41,Civ,AvDef,Target Practice,ECM,Hired Gun,https://tinyurl.com/ymbfzpwh
 398408,F-HBAI,Bretagne Angleterre Irlande,Piaggio P-180 Avanti,P180,Civ,Pusher Prop,Acronym,Vanity Plate,Vanity Plate,https://w.wiki/9wfg
@@ -248,6 +251,9 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 3C5C47,D-AGBG,Volkswagen Air Service,Dassault Falcon 7X,FA7X,Civ,Dieselgate,Not A Car,Wolfsburg,As Seen on TV,https://de.wikipedia.org/wiki/Volkswagen_Airservice
 3C5C48,D-AGBH,Volkswagen Air Service,Dassault Falcon 7X,FA7X,Civ,Dieselgate,Not A Car,Wolfsburg,As Seen on TV,https://de.wikipedia.org/wiki/Volkswagen_Airservice
 3C5C49,D-AGBI,Volkswagen Air Service,Dassault Falcon 7X,FA7X,Civ,Dieselgate,Not A Car,Wolfsburg,As Seen on TV,https://de.wikipedia.org/wiki/Volkswagen_Airservice
+3C64F4,D-AIGT,Lufthansa,Airbus A340-313,A343,Civ,IAGOS,Atmospheric Research,Climate Research,Dogs with Jobs,https://www.iagos.org/iagos-fleet/
+3C6565,D-AIKE,Discover Airlines,Airbus A330-343,A333,Civ,IAGOS,Atmospheric Research,Climate Research,Dogs with Jobs,https://www.iagos.org/iagos-fleet/
+3C656F,D-AIKO,Discover Airlines,Airbus A330-343,A333,Civ,IAGOS,Atmospheric Research,Climate Research,Dogs with Jobs,https://www.iagos.org/iagos-fleet/
 3C70B8,D-ALEX,Alexander Abramov,Airbus ACJ319 115CJ,A319,Civ,Man Made Climate Change,Oligarch,Climate Crisis,Oligarch,https://w.wiki/DixP
 3C7318,D-ALXX,Alexander Abramov,Airbus ACJ319-115X,A319,Civ,Man Made Climate Change,Oligarch,Climate Crisis,Oligarch,https://w.wiki/DixP
 3C7865,D-ANCE,Air Hamburg,Embraer Legacy 650,E35L,Civ,The Greatest Dancer,Bizjet,Vanity Plate,Vanity Plate,https://youtu.be/sOnqjkJTMaA
@@ -2083,6 +2089,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 731821,EP-FAA,Qeshm Fars Air,Boeing 747-281B,B742,Civ,Iran,Revolutionary Guard,Sanctions,Distinctive,https://twitter.com/Gerjon_/status/1427506100295938091?s=20
 731822,EP-FAB,Qeshm Fars Air,Boeing 747-281F,B742,Civ,Iran,Revolutionary Guard,Sanctions,Distinctive,https://twitter.com/Gerjon_/status/1427506100295938091?s=20
 7618CC,AP-FFL,Pak-Arab Fertilizers,Bombardier Challenger 605,CL60,Civ,Nitrates,Urea,Calcium Amonium Nitrate,As Seen on TV,https://youtu.be/7-EVAH3HaB0
+780192,B-HLR,Cathay Pacific,Airbus A330-343,A333,Civ,IAGOS,Atmospheric Research,Climate Research,Dogs with Jobs,https://www.iagos.org/iagos-fleet/
 78034F,B-3667,China Flight Inspection,Cessna Citation XLS,C56X,Civ,Fight Calibration,Measuring Stick,Trundle Wheel,Ptolemy would be proud,https://w.wiki/5FBc
 7803D0,B-3642,China Flight Inspection,Cessna Citation XLS,C56X,Civ,Fight Calibration,Measuring Stick,Trundle Wheel,Ptolemy would be proud,https://w.wiki/5FBc
 7803D1,B-3643,China Flight Inspection,Cessna Citation XLS,C56X,Civ,Fight Calibration,Measuring Stick,Trundle Wheel,Ptolemy would be proud,https://w.wiki/5FBc
@@ -2251,6 +2258,8 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 898080,P2-LAD,Lynden Air Cargo,L-100-30 Hercules,C130,Civ,Cargo,Brrrrrrrrrrrrrrr,Remote Locations,Distinctive,https://w.wiki/Cub9
 899041,B-55411,EVA Air,Airbus ACJ318-112 Elite,A318,Civ,Man Made Climate Change,Airbus Corporate Jet,Climate Crisis,Climate Crisis,https://xkcd.com/1732/
 899056,B-77777,EVA Air,Airbus ACJ318-112 Elite,A318,Civ,Man Made Climate Change,Airbus Corporate Jet,Climate Crisis,Climate Crisis,https://xkcd.com/1732/
+8991BD,B-18316,China Airlines,Airbus A330-302,A333,Civ,IAGOS,Atmospheric Research,Climate Research,Dogs with Jobs,https://www.iagos.org/iagos-fleet/
+8991BE,B-18317,China Airlines,Airbus A330-302,A333,Civ,IAGOS,Atmospheric Research,Climate Research,Dogs with Jobs,https://www.iagos.org/iagos-fleet/
 8A0328,AI-7301,Indonesian Air Force,Boeing 737,B732,Civ,VIP Transport,Must Be Nice,Wings Of The Motherland,Other Air Forces,https://w.wiki/4mjV
 8A0329,AI-7302,Indonesian Air Force,Boeing 737,B732,Civ,VIP Transport,Must Be Nice,Wings Of The Motherland,Other Air Forces,https://w.wiki/4mjV
 8A032A,AI-7303,Indonesian Air Force,Boeing 737,B732,Civ,VIP Transport,Must Be Nice,Wings Of The Motherland,Other Air Forces,https://w.wiki/4mjV
@@ -3031,6 +3040,7 @@ A466F5,N383FJ,Collezone Marchi-Luciano,North American P-51D Mustang,P51,Civ,War 
 A4677A,N383LS,Las Vegas Sands Corp,Gulfstream G500,GLF5,Civ,The Gambler,Snake Eyes,House Always Wins,As Seen on TV,https://youtu.be/_9LX8xyDPnY
 A46818,N383T,Target Corp,Gulfstream G550,GLF5,Civ,Dept Store,Bix Box Retailer,Dayton,As Seen on TV,https://en.wikipedia.org/wiki/Target_Corporation
 A46A5E,N384CF,Medway Air Ambulance,Learjet 35A,LJ35,Civ,Air Ambo,Medical Evac,Saving Lives,Flying Doctors,https://www.medwayair.com/
+A46AD6,N384HA,Hawaiian Airlines,Airbus A330-243,A332,Civ,IAGOS,Atmospheric Research,Climate Research,Dogs with Jobs,https://www.iagos.org/iagos-fleet/
 A46B73,N384PH,PHI Health,Eurocopter EC135 P2+,EC35,Civ,Air Ambo,Medical Evac,Saving Lives,Flying Doctors,https://www.phiairmedical.com/
 A46E21,N385CT,Caterpillar Inc,Bombardier Challenger 604,CL60,Civ,Backhoe,Digger,797F,As Seen on TV,https://en.wikipedia.org/wiki/Caterpillar_797
 A46E70,N385FX,University of Notre Dame,Embraer Phenom 300,E55P,Civ,Fighting Irish,The Other Football,Football,As Seen on TV,https://w.wiki/3oWV
@@ -4625,6 +4635,7 @@ C04D92,C-GDJT,Private,DHC-1 Chipmunk 1B-2-S5,DHC1,Civ,Air Experience Flight,Jump
 C04DF1,C-GDNK,Private,DHC-1 Chipmunk 22,DHC1,Civ,Air Experience Flight,Jump Johnny Jump,Air Training Corps,Jump Johnny Jump,https://youtu.be/JMz_gONS8X0
 C04F41,C-GEAI,Kenn Borek Air,Douglas DC-3 BT-67,DC3T,Civ,Turboprop,Rejuvenated,Arctic,Historic,https://w.wiki/Cxho
 C04F42,C-GEAJ,ALCI Aviation,Douglas DC-3 BT-67,DC3T,Civ,Turboprop,Rejuvenated,Indestructible,Historic,https://w.wiki/Cxho
+C04FBB,C-GEFA,Air Canada,Airbus A330-343,A333,Civ,IAGOS,Atmospheric Research,Climate Research,Dogs with Jobs,https://www.iagos.org/iagos-fleet/
 C05001,C-GEHS,PAL Aerospace,B200 Super King Air,BE20,Civ,Surveillance,Covert,Spyplane,Oxcart,https://palaerospace.com/en/our-services
 C0532C,C-GFMX,PAL Aerospace,DHC-8-314,DH8C,Civ,Surveillance,Covert,Spyplane,Oxcart,https://palaerospace.com/en/our-services
 C0539D,C-GFRG,STARS - Shock Trauma Air Rescue Service,Airbus MBB-BK117 D-2,EC45,Civ,Air Ambo,Medical Evacuation,Saving Lives,Flying Doctors,https://w.wiki/Ax42
