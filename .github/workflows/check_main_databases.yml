@@ -6,6 +6,7 @@ on:
       - "plane-alert-db.csv"
       - "plane-alert-pia.csv"
       - "plane_images.csv"
+      - "scripts/check_main_databases.py"
 
 jobs:
   checkMainDatabases:
