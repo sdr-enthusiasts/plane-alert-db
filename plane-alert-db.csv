@@ -112,6 +112,8 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 01008F,SU-BPF,Gov of Egypt,Gulfstream G400,GLF4,Gov,Dictator Alert,Egypt,Free And Fair Elections,Dictator Alert,https://w.wiki/B5xg
 010137,SU-BRF,Gov of Egypt,Cessna Citation Sovereign,C680,Gov,Dictator Alert,Egypt,Free And Fair Elections,Dictator Alert,https://w.wiki/B5xg
 010148,SU-BRG,Government of Egypt,Cessna Citation Sovereign,C680,Gov,Egypt,Dictator Alert,Free And Fair Elections,Dictator Alert,https://youtu.be/Cv6tuzHUuuk
+010166,SU-BRR,Egyptian Air Force,CASA C-295 M,C295,Mil,Cargo,Airlift,Higher And Higher For The Sake Of Glory,Other Air Forces,https://w.wiki/4$Pn
+010177,SU-BRU,Egyptian Air Force,CASA C-295 M,C295,Mil,Cargo,Airlift,Higher And Higher For The Sake Of Glory,Other Air Forces,https://w.wiki/4$Pn
 0101D0,SU-BTU,Government of Egypt,Dassault Falcon 7X,FA7X,Gov,Egypt,Dictator Alert,Free And Fair Elections,Dictator Alert,https://youtu.be/Cv6tuzHUuuk
 0101D1,SU-BTV,Government of Egypt,Dassault Falcon 7X,FA7X,Gov,Egypt,Dictator Alert,Free And Fair Elections,Dictator Alert,https://youtu.be/Cv6tuzHUuuk
 0101D2,SU-BTW,Gov of Egypt,Dassault Falcon 8X,FA8X,Gov,Dictator Alert,Egypt,Free And Fair Elections,Dictator Alert,https://w.wiki/B5xg
@@ -535,8 +537,6 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 0D8218,1192,Venezuelan Air Force,Shaanxi Y-8F-200W,AN12,Mil,Cargo,Bolivarian Military Aviation,The Paladin Of The Sovereign Space,Other Air Forces,https://w.wiki/4n52
 0D82E8,YV3360,Petroleos de Venezuela,Dassault Falcon 2000EX,F2TH,Gov,Dictator Alert,Nicolas Maduro,President4Life,Dictator Alert,https://data.dictatoralert.org/dictatorships
 0D8373,YV2984,Venezuelan Government,Airbus ACJ319-133X,A319,Gov,Dictator Alert,Nicolas Maduro,Free And Fair Elections,Dictator Alert,https://data.dictatoralert.org/dictatorships
-10166,SU-BRR,Egyptian Air Force,CASA C-295 M,C295,Mil,Cargo,Airlift,Higher And Higher For The Sake Of Glory,Other Air Forces,https://w.wiki/4$Pn
-10177,SU-BRU,Egyptian Air Force,CASA C-295 M,C295,Mil,Cargo,Airlift,Higher And Higher For The Sake Of Glory,Other Air Forces,https://w.wiki/4$Pn
 10A493,927,Pakistan Army,B200 Super King Air,BE20,Mil,Light Transport,Utility,Fixed Wing,Toy Soldiers,https://w.wiki/4myg
 1400AA,RF-00170,Russian Customs,Kamov Ka-32 S,KA27,Civ,Double Vision,Vashe Zdorovye,Helix,Big Hello,https://eng.customs.gov.ru
 140759,RA-01881,Moscow Government,MBB-Kawasaki BK 117 C-1,BK17,Gov,Moscow,Sergey Sobyanin,Government,Governments,https://www.mos.ru/en
