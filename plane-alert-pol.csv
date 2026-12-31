@@ -91,8 +91,8 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 0AE03A,MSP006,Costa Rica Police,Cessna U206G Stationair,C206,Pol,Police Squad,Policia,Surveillance,Police Forces,https://w.wiki/CuYp
 0AE03B,MSP007,Costa Rica Police,MD 600N,MD60,Pol,Police Squad,Policia,NOTAR,Police Forces,https://w.wiki/CuYp
 0AE03C,MSP008,Costa Rica Police,MD 600N,MD60,Pol,Police Squad,Policia,NOTAR,Police Forces,https://w.wiki/CuYp
-0AE040,MSP020,Costa Rica Police,C90 King Air,BE9L,Pol,Police Squad,Policia,Surveillance,Police Forces,https://w.wiki/CuYp
 0AE045,MSP019,Costa Rica Police,Piper PA-31 Navajo C,PA31,Pol,Police Squad,Policia,Surveillance,Police Forces,https://w.wiki/CuYp
+0AE046,MSP020,Costa Rica Police,C90 King Air,BE9L,Pol,Police Squad,Policia,Surveillance,Police Forces,https://w.wiki/CuYp
 0AE056,MSP002,Costa Rica Police,B200GT Super King Air,BE20,Pol,Police Squad,Policia,Surveillance,Police Forces,https://w.wiki/CuYp
 0AE090,MSP024,Costa Rica Police,Textron Aviation 208 B EX,C208,Pol,Police Squad,Policia,Surveillance,Police Forces,https://w.wiki/CuYp
 0D00D0,XC-PFT,Mexican Federal Police,Grumman GII,GLF2,Pol,Police Squad,Los Judis,Bizjet,Police Forces,https://en.wikipedia.org/wiki/Federal_Police_(Mexico)
@@ -550,7 +550,6 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 501E3A,9A-HPH,Croatian Police,AgustaWestland AW.139,A139,Pol,Police Squad,Policija,Copper Chopper,Police Forces,https://en.wikipedia.org/wiki/Law_enforcement_in_Croatia
 506E66,S5-HPD,Slovene Police,Bell 206B Jet Ranger,B06,Pol,Police Squad,You Aint Seen Me Right,Copper Chopper,Police Forces,https://tinyurl.com/p967k2fs
 506E70,S5-HPI,Slovene Police,AgustaWestland AW.169,A169,Pol,Police Squad,You Aint Seen Me Right,Copper Chopper,Police Forces,https://tinyurl.com/p967k2fs
-6413B0,5N-MDA,Nigerian Police Air Wing,Bell 429 GlobalRanger,B429,Pol,Police Squad,You Aint Seen Me Right,Copper Chopper,Police Forces,https://www.npf.gov.ng/units/airwing.php
 70C055,A4O-CV,Royal Oman Police Air Wing,CASA CN-235 100,CN35,Pol,Police Squad,You Aint Seen Me Right,Surveillance,Police Forces,https://en.wikipedia.org/wiki/Royal_Oman_Police
 70C056,A4O-CU,Royal Oman Police Air Wing,CASA CN-235 100,CN35,Pol,Police Squad,You Aint Seen Me Right,Surveillance,Police Forces,https://en.wikipedia.org/wiki/Royal_Oman_Police
 70C059,A4O-CN,Royal Oman Police Air Wing,AgustaWestland AW.109E,A109,Pol,Police Squad,The Cops,Surveillance,Police Forces,https://www.rop.gov.om/english

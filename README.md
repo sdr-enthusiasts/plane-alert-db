@@ -26,18 +26,18 @@ You can search the whole list in your browser at **<https://db.plane-alert.com/>
 
 ## Current Content
 
-There currently are about **17731** unique aircraft in **54** categories found in this repository. This [Dashboard](https://lookerstudio.google.com/reporting/94a654de-8cb5-4e7a-a3e5-e4ce25e47f37) contains details of the main list.
+There currently are about **17726** unique aircraft in **54** categories found in this repository. This [Dashboard](https://lookerstudio.google.com/reporting/94a654de-8cb5-4e7a-a3e5-e4ce25e47f37) contains details of the main list.
 These aircraft are divided into four main databases:
 
--   [plane-alert-db.csv](plane-alert-db.csv) - A list of interesting aircraft with tags, categories and links. (17731)
+-   [plane-alert-db.csv](plane-alert-db.csv) - A list of interesting aircraft with tags, categories and links. (17726)
 -   [plane-alert-pia.csv](plane-alert-pia.csv): A list that contains PIA planes. (94)
--   [plane_images.csv](plane_images.csv): A accompanying list that contains aircraft images. (12318)
+-   [plane_images.csv](plane_images.csv): A accompanying list that contains aircraft images. (12316)
 
 Based on these main databases, several derivative databases are created using a [GitHub action](https://github.com/sdr-enthusiasts/plane-alert-db/actions/workflows/create_db_derivatives.yaml):
 
--   [plane-alert-civ.csv](plane-alert-civ.csv) - Civilian Registered Aircraft, includes Historic and Distinctive. (4725)
--   [plane-alert-mil.csv](plane-alert-mil.csv) - Military Only. (9954)
--   [plane-alert-pol.csv](plane-alert-pol.csv) - Police Forces. (1029)
+-   [plane-alert-civ.csv](plane-alert-civ.csv) - Civilian Registered Aircraft, includes Historic and Distinctive. (4724)
+-   [plane-alert-mil.csv](plane-alert-mil.csv) - Military Only. (9951)
+-   [plane-alert-pol.csv](plane-alert-pol.csv) - Police Forces. (1028)
 -   [plane-alert-gov.csv](plane-alert-gov.csv) - Governments, Gov Agencies and Dictators. (2023)
 
 A second version of each of the above lists contains up to 4 image links per aircraft. These lists are created in [GitHub action](https://github.com/sdr-enthusiasts/plane-alert-db/actions/workflows/create_db_derivatives.yaml) using the [plane_images.csv](plane_images.csv) database. **Please consider this experimental, do not come to rely on any of the image links**
@@ -75,7 +75,7 @@ Think of categories like groups, with similar or related aircraft listed togethe
 |Flying Doctors|Air Ambulance and Medical Flights|841|
 |Football|Actual, Aussie Rules or American. We don't discriminate.|22|
 |GAF|Aircraft of the German Air Force|419|
-|Gas Bags|Would you like to ride in my beautiful balloon?|14|
+|Gas Bags|Would you like to ride in my beautiful balloon?|13|
 |Governments|Aircraft registered to Governments|274|
 |Gunship|Brrrrrrrrrrrrrrrrrrrt|265|
 |Hired Gun|Why do the dirty work when someone else can do it for you?|336|
@@ -85,26 +85,26 @@ Think of categories like groups, with similar or related aircraft listed togethe
 |Jump Johnny Jump|de Havilland Chipmunks. Air Cadets of a certain age will understand.|388|
 |Nuclear|Nuclear Emergency Support Team etc.|19|
 |Oligarch|I made this money all by myself.|39|
-|Other Air Forces|Air Force aircraft that are not GAF, RAF, or USAF|2476|
+|Other Air Forces|Air Force aircraft that are not GAF, RAF, or USAF|2474|
 |Other Navies|Navy Aircraft that are not Royal Navy Fleet Air Arm or United States Navy|204|
 |Oxcart|Intelligence gathering aircraft|772|
 |Papers Please|Immigration enforcement aircraft. The documented kind.|345|
 |Perfectly Serviceable Aircraft|Why do you keep jumping out of a Perfectly Serviceable Aircraft aka Skydiving planes|75|
 |PIA|Privacy ICAO Address....you can run, but you cannot hide.|15|
-|Police Forces|Your friendly neighbourhood flying (insert local colloquialism here).|939|
+|Police Forces|Your friendly neighbourhood flying (insert local colloquialism here).|938|
 |Ptolemy would be proud|Mapping and Aerial Survey aircraft.|243|
 |Quango|NATO, United Nations, World Bank etc.|33|
 |Radiohead|Very Very special aircraft. Think VC25.|6|
 |RAF|Aircraft of the Royal Air Force|250|
 |Royal Aircraft|Aircraft used or owned by the UK Royal Family|9|
 |Royal Navy Fleet Air Arm|Aircraft of the Royal Navy Fleet Air Arm|97|
-|Special Forces|The best of the best of the best. Sir.|179|
-|Toy Soldiers|Armies from around the world.|1074|
+|Special Forces|The best of the best of the best. Sir.|178|
+|Toy Soldiers|Armies from around the world.|1075|
 |UAV|It's not natural, I tell 'ya!|262|
 |UK National Police Air Service|Your friendly neighbourhood flying bobby.|24|
 |Ukraine|Aircraft from Ukraine|43|
 |United States Marine Corps|Aircraft of the United States Marine Corps, Oorah!|271|
-|United States Navy|United States Naval avaitors. Some say they are the best of the best.|646|
+|United States Navy|United States Naval avaitors. Some say they are the best of the best.|645|
 |USAF|Aircraft of the United States Air Force|2483|
 |Vanity Plate|Distinctive registrations|104|
 |Watch Me Fly|Flying and Training Schools|75|
