@@ -402,6 +402,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 44C1E3,G-14,Belgian Federal Police,MD 520N,MD52,Pol,Police Squad,Waffles,NOTAR,Police Forces,https://en.wikipedia.org/wiki/Federal_Police_(Belgium)
 44C1E4,G-15,Belgian Federal Police,MD 520N,MD52,Pol,Police Squad,You Aint Seen Me Right,NOTAR,Police Forces,https://en.wikipedia.org/wiki/Federal_Police_(Belgium)
 44C1E5,G-10,Belgian Federal Police,MD 900 Explorer,EXPL,Pol,Police Squad,You Aint Seen Me Right,NOTAR,Police Forces,https://en.wikipedia.org/wiki/Federal_Police_(Belgium)
+44C1E7,G-11,Belgian Federal Police,MD 900 Explorer,EXPL,Pol,Police Squad,You Aint Seen Me Right,NOTAR,Police Forces,https://en.wikipedia.org/wiki/Federal_Police_(Belgium)
 44C1E8,G-12,Belgian Federal Police,MD 900 Explorer,EXPL,Pol,Police Squad,You Aint Seen Me Right,NOTAR,Police Forces,https://en.wikipedia.org/wiki/Federal_Police_(Belgium)
 44C1E9,G-16,Belgian Federal Police,MD 900 Explorer,EXPL,Pol,Police Squad,You Aint Seen Me Right,NOTAR,Police Forces,https://en.wikipedia.org/wiki/Federal_Police_(Belgium)
 44C1EA,G-17,Belgian Federal Police,MD 900 Explorer,EXPL,Pol,Police Squad,You Aint Seen Me Right,NOTAR,Police Forces,https://en.wikipedia.org/wiki/Federal_Police_(Belgium)
@@ -685,6 +686,7 @@ A07C86,N130PR,Puerto Rico Police Dept,Raytheon Baron G58,BE58,Pol,Police Squad,T
 A0967B,N137PD,Puerto Rico Police Dept,Bell 407,B407,Pol,Police Squad,The Cops,Copper Chopper,Police Forces,https://en.wikipedia.org/wiki/Puerto_Rico_Police
 A09A32,N138PD,Puerto Rico Police Dept,Bell 407,B407,Pol,Police Squad,The Cops,Copper Chopper,Police Forces,https://en.wikipedia.org/wiki/Puerto_Rico_Police
 A09DE9,N139PD,Puerto Rico Police Dept,Bell 407,B407,Pol,Police Squad,The Cops,Copper Chopper,Police Forces,https://en.wikipedia.org/wiki/Puerto_Rico_Police
+A0A36D,N140HP,California Highway Patrol,Gippsland GA-8 TC-320 Airvan,GA8,Pol,CHiPS,Ponch,Highway Patrol,Police Forces,https://en.wikipedia.org/wiki/California_Highway_Patrol
 A0ACF4,N1423W,Maricopa County Sheriff,Cessna 206H,C206,Pol,Police Squad,The Cops,Surveillance,Police Forces,https://www.mcso.org/
 A0B702,N145TX,Texas Department of Public Safety,Eurocopter EC145,EC45,Pol,Police Squad,Texas DPS,Copper Chopper,Papers Please,https://registry.faa.gov/aircraftinquiry/Search/NNumberResult?NNumberTxt=145TX
 A0D049,N1510L,Dallas Police Dept,Bell 206B Jet Ranger,B06,Pol,Police Squad,The Cops,Copper Chopper,Police Forces,https://dallaspolice.net
@@ -745,11 +747,13 @@ A32877,N302TP,Tulsa Police Dept,Eurocopter AS350 Squirrel,AS50,Pol,Police Squad,
 A32B2C,N303HF,Honolulu Police Dept,MD 520N,MD52,Pol,Police Squad,Makai,NOTAR,Police Forces,https://www.honolulupd.org
 A3323A,N305DK,Washington State Patrol,Cessna 206H Stationaire,C206,Pol,Rain Spots on the Lens,Flying Copper,Eye in the Sky,Police Forces,https://w.wiki/DLWM
 A34FD3,N312SD,Harris County Sheriff's Office,Eurocopter Squirrel AS.350 B3,AS50,Pol,Police Squad,The Cops,Copper Chopper,Police Forces,https://en.wikipedia.org/wiki/Eurocopter_AS350_%C3%89cureuil
+A3566A,N314HP,California Highway Patrol,Eurocopter AS350 Squirrel B,AS50,Pol,CHiPS,Ponch,Highway Patrol,Police Forces,https://en.wikipedia.org/wiki/California_Highway_Patrol
 A37A70,N323LA,Los Angeles Police Dept,Eurocopter AS350 Squirrel,AS50,Pol,Police Squad,The Cops,Copper Chopper,Police Forces,https://www.lapdonline.org
 A385E3,N326PD,Anaheim Police Dept,Eurocopter AS350 Squirrel,AS50,Pol,Police Squad,The Cops,Copper Chopper,Police Forces,https://www.anaheim.net/171/Police-Department
 A3917E,N329TX,Texas Department of Public Safety,Airbus AS350 B3 Ecureuil,AS50,Pol,Police Squad,Texas DPS,Copper Chopper,Papers Please,https://registry.faa.gov/aircraftinquiry/Search/NNumberResult?NNumberTxt=329TX
 A39D3F,N332AB,Kansas City Police Dept,Hughes OH-6A Cayuse,H500,Pol,Police Squad,The Cops,Copper Chopper,Police Forces,https://www.kcpd.org
 A3BAD1,N3399,Indianapolis PD,Bell 206A Jet Ranger,B06,Pol,Police Squad,The Cops,Copper Chopper,Police Forces,https://tinyurl.com/28bfj8u6
+A3C1C2,N341HP,California Highway Patrol,Eurocopter AS350 Squirrel B3,AS50,Pol,CHiPS,Ponch,Highway Patrol,Police Forces,https://en.wikipedia.org/wiki/California_Highway_Patrol
 A3E5EE,N350MP,Memphis Police Dept,Eurocopter AS350 Squirrel,AS50,Pol,Police Squad,The Cops,Copper Chopper,Police Forces,https://memphispolice.org
 A3E903,N351FB,Phoenix Police Dept,Eurocopter EC120B Colibri,EC20,Pol,Police Squad,The Cops,Copper Chopper,Police Forces,https://www.phoenix.gov/police
 A3ECBA,N352FB,Phoenix Police Dept,Eurocopter AS350 Squirrel,AS50,Pol,Police Squad,The Cops,Copper Chopper,Police Forces,https://www.phoenix.gov/police
@@ -882,10 +886,13 @@ AA74E9,N773HP,Florida Highway Patrol,Cessna T206H Turbo Stationair,T206,Pol,Eye 
 AA9BC3,N783AZ,Arizona Department of Public Safety,Bell 429 GlobalRanger,B429,Pol,Police Squad,The Cops,Copper Chopper,Police Forces,https://www.azdps.gov/organization/asd/aviation
 AADE5D,N8NF,Pasadena Police Dept,Bell 206B Jet Ranger,B06,Pol,Police Squad,The Cops,Copper Chopper,Police Forces,https://www.cityofpasadena.net/police
 AAE0C2,N80NT,Los Angeles Police Dept,Eurocopter AS350 Squirrel,AS50,Pol,Police Squad,The Cops,Copper Chopper,Police Forces,https://www.lapdonline.org
+AAED42,N803CP,Baltimore County Police Dept,Eurocopter AS350 Squirrel B3,AS50,Pol,Police Squad,The Cops,Copper Chopper,Police Forces,https://www.baltimorepolice.org
+AAF0F9,N804CP,Baltimore County Police Dept,Eurocopter AS350 Squirrel B3,AS50,Pol,Police Squad,The Cops,Copper Chopper,Police Forces,https://www.baltimorepolice.org
 AAF1DA,N804MP,Miami Dade Police Dept,Eurocopter AS350 Squirrel,AS50,Pol,Police Squad,The Cops,Copper Chopper,Police Forces,https://www.miamidade.gov/global/police/home.page
 AAF591,N805MP,Miami Dade Police Dept,Eurocopter AS350 Squirrel,AS50,Pol,Police Squad,The Cops,Copper Chopper,Police Forces,https://www.miamidade.gov/global/police/home.page
 AAF948,N806MP,Miami Dade Police Dept,Eurocopter AS350 Squirrel,AS50,Pol,Police Squad,The Cops,Copper Chopper,Police Forces,https://www.miamidade.gov/global/police/home.page
 AAFCFF,N807MP,Miami Dade Police Dept,Eurocopter AS350 Squirrel,AS50,Pol,Police Squad,The Cops,Copper Chopper,Police Forces,https://www.miamidade.gov/global/police/home.page
+AAFFD5,N808CP,Baltimore County Police Dept,Eurocopter AS350 Squirrel B3,AS50,Pol,Police Squad,The Cops,Copper Chopper,Police Forces,https://www.baltimorepolice.org
 AB11C9,N812LE,Maricopa County Sheriff,Bell 429 GlobalRanger,B429,Pol,Police Squad,The Cops,Copper Chopper,Police Forces,https://www.mcso.org/
 AB2C8A,N819TX,Texas Department of Public Safety,Airbus AS350 B3 Ecureuil,AS50,Pol,Police Squad,Texas DPS,Copper Chopper,Papers Please,https://registry.faa.gov/aircraftinquiry/Search/NNumberResult?NNumberTxt=819TX
 AB322C,N820PM,San Antonio Police Dept,Airbus EC-120,EC20,Pol,Police Squad,The Cops,Copper Chopper,Police Forces,https://www.sa.gov/Directory/Departments/SAPD/About/Divisions

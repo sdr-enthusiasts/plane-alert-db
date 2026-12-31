@@ -35,10 +35,10 @@ These aircraft are divided into four main databases:
 
 Based on these main databases, several derivative databases are created using a [GitHub action](https://github.com/sdr-enthusiasts/plane-alert-db/actions/workflows/create_db_derivatives.yaml):
 
--   [plane-alert-civ.csv](plane-alert-civ.csv) - Civilian Registered Aircraft, includes Historic and Distinctive. (4724)
--   [plane-alert-mil.csv](plane-alert-mil.csv) - Military Only. (9951)
--   [plane-alert-pol.csv](plane-alert-pol.csv) - Police Forces. (1028)
--   [plane-alert-gov.csv](plane-alert-gov.csv) - Governments, Gov Agencies and Dictators. (2023)
+-   [plane-alert-civ.csv](plane-alert-civ.csv) - Civilian Registered Aircraft, includes Historic and Distinctive. (4683)
+-   [plane-alert-mil.csv](plane-alert-mil.csv) - Military Only. (9990)
+-   [plane-alert-pol.csv](plane-alert-pol.csv) - Police Forces. (1035)
+-   [plane-alert-gov.csv](plane-alert-gov.csv) - Governments, Gov Agencies and Dictators. (2018)
 
 A second version of each of the above lists contains up to 4 image links per aircraft. These lists are created in [GitHub action](https://github.com/sdr-enthusiasts/plane-alert-db/actions/workflows/create_db_derivatives.yaml) using the [plane_images.csv](plane_images.csv) database. **Please consider this experimental, do not come to rely on any of the image links**
 
@@ -69,14 +69,14 @@ Think of categories like groups, with similar or related aircraft listed togethe
 |Coastguard|Coastguard, Customs and Border Patrols|461|
 |Da Comrade|Russian or Soviet Aircraft|92|
 |Dictator Alert|People of potentially questionable morals and values|316|
-|Distinctive|Unique and/or special aircraft e.g. The AN-225 Myria, NASA aircraft, Testbeds|728|
+|Distinctive|Unique and/or special aircraft e.g. The AN-225 Myria, NASA aircraft, Testbeds|729|
 |Dogs with Jobs|Aircraft with specific roles and/or modifications|224|
 |Don't you know who I am?|Famous People. I was going to say notable, but I'll go with Famous|81|
 |Flying Doctors|Air Ambulance and Medical Flights|841|
 |Football|Actual, Aussie Rules or American. We don't discriminate.|22|
 |GAF|Aircraft of the German Air Force|419|
 |Gas Bags|Would you like to ride in my beautiful balloon?|13|
-|Governments|Aircraft registered to Governments|274|
+|Governments|Aircraft registered to Governments|273|
 |Gunship|Brrrrrrrrrrrrrrrrrrrt|265|
 |Hired Gun|Why do the dirty work when someone else can do it for you?|336|
 |Historic|It's older than I am and most likely has a prop.|579|
@@ -87,7 +87,7 @@ Think of categories like groups, with similar or related aircraft listed togethe
 |Oligarch|I made this money all by myself.|39|
 |Other Air Forces|Air Force aircraft that are not GAF, RAF, or USAF|2474|
 |Other Navies|Navy Aircraft that are not Royal Navy Fleet Air Arm or United States Navy|204|
-|Oxcart|Intelligence gathering aircraft|772|
+|Oxcart|Intelligence gathering aircraft|774|
 |Papers Please|Immigration enforcement aircraft. The documented kind.|345|
 |Perfectly Serviceable Aircraft|Why do you keep jumping out of a Perfectly Serviceable Aircraft aka Skydiving planes|75|
 |PIA|Privacy ICAO Address....you can run, but you cannot hide.|15|
@@ -99,13 +99,13 @@ Think of categories like groups, with similar or related aircraft listed togethe
 |Royal Aircraft|Aircraft used or owned by the UK Royal Family|9|
 |Royal Navy Fleet Air Arm|Aircraft of the Royal Navy Fleet Air Arm|97|
 |Special Forces|The best of the best of the best. Sir.|178|
-|Toy Soldiers|Armies from around the world.|1075|
+|Toy Soldiers|Armies from around the world.|1074|
 |UAV|It's not natural, I tell 'ya!|262|
 |UK National Police Air Service|Your friendly neighbourhood flying bobby.|24|
 |Ukraine|Aircraft from Ukraine|43|
 |United States Marine Corps|Aircraft of the United States Marine Corps, Oorah!|271|
 |United States Navy|United States Naval avaitors. Some say they are the best of the best.|645|
-|USAF|Aircraft of the United States Air Force|2483|
+|USAF|Aircraft of the United States Air Force|2482|
 |Vanity Plate|Distinctive registrations|104|
 |Watch Me Fly|Flying and Training Schools|75|
 |You came here in that thing?|Microlights, tiny planes and helis..think Yakima Super Breezy.|117|

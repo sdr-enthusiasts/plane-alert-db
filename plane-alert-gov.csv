@@ -3,7 +3,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 00415C,Z-WPE,Air Zimbabwe,Boeing 767,B762,Gov,Dictator Alert,Emmerson Mnangagwa,Free And Fair Elections,Dictator Alert,https://data.dictatoralert.org/dictatorships
 0082C0,ZS-BAL,United Nations,BAe 125,H25B,Gov,United Nations,World Police,International Peace,Quango,https://www.un.org/en
 00870E,ZS-ATD,United Nations,LET L-410 UVP-E,L410,Gov,United Nations,World Police,International Peace,Quango,https://www.un.org/en
-00871C,ZS-CRJ,United Nations,Mitsubushi CRJ-100ER,CRJ1,Gov,United Nations,World Police,International Peace,Quango,https://www.un.org/en
+00871C,ZS-CRJ,United Nations,Mitsubishi CRJ-100ER,CRJ1,Gov,United Nations,World Police,International Peace,Quango,https://www.un.org/en
 0093AB,ZS-HLA,South African Fire Fighting Association,Bell UH-1H Iroquois,UH1,Gov,Flying Fire Extinguisher,Air Attack,Wildfire,Aerial Firefighter,https://www.fpasa.co.za
 0093B5,ZS-HLK,South African Fire Fighting Association,Bell UH-1H Iroquois,UH1,Gov,Flying Fire Extinguisher,Air Attack,Wildfire,Aerial Firefighter,https://www.fpasa.co.za
 0093C2,ZS-HLX,South African Fire Fighting Association,Bell UH-1H Iroquois,UH1,Gov,Flying Fire Extinguisher,Air Attack,Wildfire,Aerial Firefighter,https://www.fpasa.co.za
@@ -29,7 +29,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 0101D3,SU-BTT,Government of Egypt,Dassault Falcon 7X,FA7X,Gov,Egypt,Dictator Alert,Free And Fair Elections,Dictator Alert,https://youtu.be/Cv6tuzHUuuk
 010230,SU-EGY,Gov of Egypt,Boeing 747-830,B748,Gov,Dictator Alert,Egypt,Free And Fair Elections,Dictator Alert,https://w.wiki/B5xg
 018019,5A-DCN,Gov of Libya,Dassault Falcon 900EX,F900,Gov,Dictator Alert,Abdul Hamid Dbeibeh,Free And Fair Elections,Dictator Alert,https://data.dictatoralert.org/dictatorships
-01801C,5A-CAA,Libyan Air Force,Antonov An-74TK-300,A743,Gov,Dictator Alert,Abdul Hamid Dbeibeh,Free And Fair Election,Dictator Alert,https://data.dictatoralert.org/dictatorships
+01801C,5A-CAA,Libyan Air Force,Antonov An-74TK-300,AN72,Gov,Dictator Alert,Abdul Hamid Dbeibeh,Free And Fair Election,Dictator Alert,https://data.dictatoralert.org/dictatorships
 018021,5A-ONE,Gov of Libya,Airbus A340-213,A342,Gov,Dictator Alert,Abdul Hamid Dbeibeh,Free And Fair Elections,Dictator Alert,https://data.dictatoralert.org/dictatorships
 018030,5A-UAA,Gov of Libya,Bombardier Challenger 300,CL30,Gov,Dictator Alert,Abdul Hamid Dbeibeh,Free And Fair Elections,Dictator Alert,https://tinyurl.com/3m82af6x
 018098,5A-POL,Libyan Government,Ilyushin IL-76TD,IL76,Gov,Dictator Alert,General Hafar,Free And Fair Elections,Dictator Alert,https://data.dictatoralert.org/dictatorships
@@ -74,6 +74,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 06407E,5N-RSN,Rivers State Government,AgustaWestland AW.139,A139,Gov,Nigeria,Ezenwo Nyesom Wike,Government,Governments,http://riversstate.gov.ng
 0640F0,5N-FGU,Nigerian Air Force,Dassault Falcon 7X,FA7X,Gov,Nigeria,Lads From Lagos,Government,Governments,https://en.wikipedia.org/wiki/Nigeria
 0640F1,5N-FGV,Nigerian Air Force,Dassault Falcon 7X,FA7X,Gov,Nigeria,Lads From Lagos,Government,Governments,https://en.wikipedia.org/wiki/Nigeria
+0640F2,5N-FGW,Nigerian Air Force,Gulfstream G550,GLF5,Gov,Nigeria,Lads From Lagos,Government,Governments,https://en.wikipedia.org/wiki/Nigeria
 06435D,5N-FGY,Nigerian Air Force,Bombardier Global 7500,GL7T,Gov,Nigeria,Lads From Lagos,Government,Governments,https://en.wikipedia.org/wiki/Nigeria
 06804E,5X-UGF,Government of Uganda,Gulfstream G550,GLF5,Gov,Must Be Nice,Yoweri Museveni,Government,Governments,https://en.wikipedia.org/wiki/Politics_of_Uganda
 06A001,A7-HHK,Qatar Amiri Flight,Airbus A340-211,A342,Gov,Dictator Alert,Tamim bin Hamad Al Thani,President4Life,Dictator Alert,https://data.dictatoralert.org/dictatorships
@@ -179,7 +180,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 140759,RA-01881,Moscow Government,MBB-Kawasaki BK 117 C-1,BK17,Gov,Moscow,Sergey Sobyanin,Government,Governments,https://www.mos.ru/en
 14F114,RA-61716,Russia Special Flight Detachment,Antonov An-148 100EA,A148,Gov,Dictator Alert,Vladimir Putin,Vova,Dictator Alert,https://data.dictatoralert.org/dictatorships
 14F118,RA-61720,Russia Special Flight Detachment,Antonov An-148 100EA,A148,Gov,Dictator Alert,Vladimir Putin,Vova,Dictator Alert,https://data.dictatoralert.org/dictatorships
-14FA3A,RA-64058,Russia Special Flight Detachment,Tupolev Tu-204-300,T204,Gov,Dictator Alert,Kim Jong-un,President4Life,Dictator Alert,https://youtu.be/Rsz-_fgWspo
+14FA3A,RA-64058,Russia Special Flight Detachment,Tupolev Tu-204-300,T204,Gov,Dictator Alert,Vladimir Putin,Vova,Dictator Alert,https://data.dictatoralert.org/dictatorships
 14FC05,RA-64517,Russia Special Flight Detachment,Tupolev Tu-214PU,T204,Gov,Dictator Alert,Vladimir Putin,Vova,Dictator Alert,https://data.dictatoralert.org/dictatorships
 14FC08,RA-64520,Russia Special Flight Detachment,Tupolev Tu-214PU,T204,Gov,Dictator Alert,Vladimir Putin,Vova,Dictator Alert,https://data.dictatoralert.org/dictatorships
 14FC0A,RA-64522,Russia Special Flight Detachment,Tupolev Tu-214SUS,T204,Gov,Dictator Alert,Vladimir Putin,Vova,Dictator Alert,https://data.dictatoralert.org/dictatorships
@@ -228,6 +229,8 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 300337,I-DPCC,Italian Protezione Civile,Bombardier CL-415 T,CL2T,Gov,Super Scooper,Air Attack,Wildfire,Aerial Firefighter,https://en.wikipedia.org/wiki/Protezione_Civile
 3003B6,I-DPCN,Italian Protezione Civile,Bombardier CL-415 T,CL2T,Gov,Super Scooper,Air Attack,Wildfire,Aerial Firefighter,https://en.wikipedia.org/wiki/Protezione_Civile
 30041D,I-DPCS,Italian Protezione Civile,Bombardier CL-415 T,CL2T,Gov,Super Scooper,Air Attack,Wildfire,Aerial Firefighter,https://en.wikipedia.org/wiki/Protezione_Civile
+320003,MM62248,Italian Customs Police,Piaggio P-180 Avanti,P180,Gov,Maritime Patrol,Coastguard,Eye In The Sky,Coastguard,https://en.wikipedia.org/wiki/Guardia_di_Finanza
+320004,MM62249,Italian Customs Police,Piaggio P-180 Avanti II,P180,Gov,Maritime Patrol,Coastguard,Eye In The Sky,Coastguard,https://en.wikipedia.org/wiki/Guardia_di_Finanza
 320008,MM81741,Italian Coast Guard,AgustaWestland AW.139,A139,Gov,Maritime Patrol,Search And Rescue,Mae West,Coastguard,https://www.guardiacostiera.gov.it/en
 320009,MM81747,Italian Coast Guard,AgustaWestland AW.139,A139,Gov,Maritime Patrol,Search And Rescue,Mae West,Coastguard,https://www.guardiacostiera.gov.it/en
 32000A,MM81748,Italian Coast Guard,AgustaWestland AW.139,A139,Gov,Maritime Patrol,Search And Rescue,Mae West,Coastguard,https://www.guardiacostiera.gov.it/en
@@ -318,7 +321,6 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 3B7BA2,F-ZBPI,Securite Civile,Eurocopter EC145,EC45,Gov,Search And Rescue,Air Attack,EMS,Aerial Firefighter,https://w.wiki/4nsA
 3B7BA8,F-ZBQR,Securite Civile,Eurocopter EC145,EC45,Gov,Search And Rescue,Air Attack,EMS,Aerial Firefighter,https://w.wiki/4nsA
 3B7F72,F-ZAFT,DGA Essais en Vol,Fokker F100,F100,Gov,Testbed,ABE-NG,Flight Test,Dogs with Jobs,https://www.aeroflight.co.uk/ops/gov/dga-essais-en-vol.htm
-3B7F76,301,French Air Force,Dassault Rafale B,RFAL,Gov,Canards,Vive La France,Armee De Lair,Other Air Forces,https://www.defense.gouv.fr/english/air
 3C5829,D-AFAI,United Nations,Bombardier Challenger 604,CL60,Gov,United Nations,World Police,International Peace,Quango,https://www.un.org/en
 3CC011,YV3000,Venezuelan Air Force,Dornier Do 228-NG,D228,Gov,Dictator Alert,Nicolas Maduro,Free And Fair Elections,Dictator Alert,https://data.dictatoralert.org/dictatorships
 3CC9AB,D-CDRF,DRF Luftrettung,Learjet 35A,LJ35,Gov,Air Ambo,Medical Evac,Saving Lives,Flying Doctors,https://www.drf-luftrettung.de
@@ -364,10 +366,10 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 40729C,G-SCIR,2 Excel Aviation,Piper PA-31 Navajo C,PA31,Gov,Maritime Patrol,Search And Rescue,Mae West,Coastguard,https://en.wikipedia.org/wiki/Her_Majesty%27s_Coastguard
 407814,G-HMGA,HM Coastguard,B200 Super King Air,BE20,Gov,Border Patrol,Search And Rescue,Mae West,Coastguard,https://en.wikipedia.org/wiki/Her_Majesty%27s_Coastguard
 407843,G-HMGB,HM Coastguard,B200 Super King Air,BE20,Gov,Border Patrol,Search And Rescue,Mae West,Coastguard,https://en.wikipedia.org/wiki/Her_Majesty%27s_Coastguard
-407918,G-TEKV,UK Border Force,Tekever AR5,UAV,Gov,UAV,Border Patrol,Uphold The Public Trust,UAV,https://www.justice.gov
+407918,G-TEKV,UK Border Force,Tekever AR5,DRON,Gov,UAV,Border Patrol,Uphold The Public Trust,UAV,https://www.gov.uk/government/organisations/border-force
 407A3E,G-XATW,UK Government,Airbus A321neo,A21N,Gov,Boris Is A Liar,Waste Of Taxpayers Money,What Party?,Governments,https://www.bbc.co.uk/news/uk-politics-60159230
-407D8F,G-ZAHS,Government of the United Kingdom,Dassault Falcon 900LX,F900,Gov,VIP Transport,Governments,,RAF,https://en.wikipedia.org/wiki/Air_transport_of_the_British_royal_family_and_government
-407D90,G-ZABH,Government of the United Kingdom,Dassault Falcon 900LX,F900,Gov,VIP Transport,Governments,,RAF,https://en.wikipedia.org/wiki/Air_transport_of_the_British_royal_family_and_government
+407D8F,G-ZAHS,Government of the United Kingdom,Dassault Falcon 900LX,F900,Gov,VIP Transport,Governments,United Kingdom,RAF,https://en.wikipedia.org/wiki/Air_transport_of_the_British_royal_family_and_government
+407D90,G-ZABH,Government of the United Kingdom,Dassault Falcon 900LX,F900,Gov,VIP Transport,Governments,United Kingdom,RAF,https://en.wikipedia.org/wiki/Air_transport_of_the_British_royal_family_and_government
 407DCA,G-HMGC,HM Coastguard,Beech King Air 200,BE20,Gov,Border Patrol,Search And Rescue,Mae West,Coastguard,https://en.wikipedia.org/wiki/Her_Majesty%27s_Coastguard
 407DFC,G-GBNI,Government of the United Kingdom,Airbus A321neo,A21N,Gov,VIP Transport,Governments,Keir Starmer,RAF,https://en.wikipedia.org/wiki/Air_transport_of_the_British_royal_family_and_government
 407F86,G-HMGG,HM Coastguard,Raytheon Aircraft Company King Air B350,B350,Gov,Border Patrol,Search And Rescue,Mae West,Coastguard,https://en.wikipedia.org/wiki/Her_Majesty%27s_Coastguard
@@ -402,8 +404,6 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 468111,273,Hellenic Air Force,Dassault Falcon 7X,FA7X,Gov,Greece,Katerina Sakellaropoulou,Government,Governments,https://en.wikipedia.org/wiki/Greece
 4681E4,135L-484,Hellenic Air Force,Embraer Legacy 600,E35L,Gov,Greece,Katerina Sakellaropoulou,Government,Governments,https://en.wikipedia.org/wiki/Greece
 4682A6,678,Hellenic Air Force,Gulfstream G500,GLF5,Gov,Greece,Katerina Sakellaropoulou,Government,Governments,https://en.wikipedia.org/wiki/Greece
-4682E6,742,Hellenic Air Force,Lockheed C-130H Hercules,C130,Gov,Cargo,Absolute Unit,Always Dominate the Heights,Other Air Forces,https://w.wiki/57PL
-4682F0,752,Hellenic Air Force,Lockheed C-130H Hercules,C130,Gov,Cargo,Absolute Unit,Always Dominate the Heights,Other Air Forces,https://w.wiki/57PL
 46A0C4,SX-HFD,Greek Fire Dept,MBB-Kawasaki BK 117 C-1,BK17,Gov,Flying Fire Extinguisher,Air Attack,Wildfire,Aerial Firefighter,https://w.wiki/4mco
 46A0C5,SX-HFE,Greek Fire Dept,MBB-Kawasaki BK 117 C-1,BK17,Gov,Flying Fire Extinguisher,Air Attack,Wildfire,Aerial Firefighter,https://w.wiki/4mco
 46A0C6,SX-HFF,Greek Fire Dept,Eurocopter AS332 Super Puma,AS32,Gov,Firebird,Air Attack,Wildfire,Aerial Firefighter,https://en.wikipedia.org/wiki/Hellenic_Fire_Service
@@ -437,9 +437,6 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 48C15E,SN-42YG,Polish Border Guard,PZL-104M Wilga 2000,PZ4M,Gov,Border Patrol,Straz Graniczna,Surveillance,Coastguard,https://www.strazgraniczna.pl
 48C4DE,SN-48YG,Polish Border Guard,Safran S-15 Patroller UAV,S15U,Gov,UAV,Straz Graniczna,Surveillance,Coastguard,https://www.strazgraniczna.pl
 48C65E,SN-47YG,Polish Border Guard,Stemme S-15,S15S,Gov,Border Patrol,Straz Graniczna,Surveillance,Coastguard,https://www.strazgraniczna.pl
-48D8E1,1502,Polish Air Force,Lockheed C-130E Hercules,C130,Gov,Chonky Boy,Tactical Airlift,Flying Troops,Other Air Forces,https://w.wiki/4nEo
-48D8E2,1503,Polish Air Force,Lockheed C-130E Hercules,C130,Gov,Chonky Boy,Tactical Airlift,Flying Troops,Other Air Forces,https://w.wiki/4nEo
-48D8E4,1505,Polish Air Force,Lockheed C-130E Hercules,C130,Gov,Chonky Boy,Tactical Airlift,Flying Troops,Other Air Forces,https://w.wiki/4nEo
 48D960,0001,Polish Air Force,Gulfstream G550,GLF5,Gov,Przyjemny,Andrzej Duda,Government,Head of State,https://w.wiki/4nEk
 48D961,0002,Polish Government,Gulfstream G550,GLF5,Gov,Przyjemny,Andrzej Duda,Government,Head of State,https://w.wiki/4nEk
 48D980,0110,Polish Government,Boeing 737NG,B738,Gov,Przyjemny,Andrzej Duda,Government,Head of State,https://w.wiki/4nEk
@@ -453,7 +450,6 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 4A35F9,818,Romanian Border Patrol,Schiebel Camcopter S-100,ZZZZ,Gov,Drone,Maritime Patrol,Coastguard,UAV,https://w.wiki/4x6X
 4A35FA,819,Romanian Border Patrol,Schiebel Camcopter S-100,ZZZZ,Gov,Drone,Maritime Patrol,Coastguard,UAV,https://w.wiki/4x6X
 4A8199,102004,Swedish Air Force,Gulfstream G-IV SP,GLF4,Gov,Sweden,Magdalena Andersson,Government,Governments,https://en.wikipedia.org/wiki/Swedish_royal_family
-4A81E6,86001,Swedish Air Force,NA Sabreliner,SBR1,Gov,Testbed,System Test,Smakar det sa kostar det,Other Air Forces,https://w.wiki/DixW
 4A81F9,102002,Swedish Air Force,Gulfstream G-IV SP,GLF4,Gov,Electonic Reccon,Covert,Surveillance,Oxcart,https://en.wikipedia.org/wiki/Swedish_royal_family
 4A822A,102005,Swedish Air Force,Gulfstream G550 TP-102D,GLF5,Gov,Sweden,Magdalena Andersson,Government,Governments,https://en.wikipedia.org/wiki/Swedish_royal_family
 4AB421,SE-MAA,Swedish Coast Guard,DHC-8-315 MPA,DH8C,Gov,Maritime Patrol,Search And Rescue,Mae West,Coastguard,https://www.kustbevakningen.se/en/
@@ -465,8 +461,6 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 4AB510,SE-MHP,SAAB Aircraft,Air Tractor AT-802,AT8T,Gov,Flying Fire Extinguisher,Air Attack,Wildfire,Aerial Firefighter,https://www.saab.com/products/aerial-firefighting
 4B0D6D,HB-FCF,Armasuisse,Pilatus PC-6 B1-H2,PC6T,Gov,Defense Procurement,Test Flight,Calibration,Quango,https://www.ar.admin.ch/en/home.html
 4B0EA6,HB-FOG,Armasuisse,Pilatus PC-12 Eagle,PC12,Gov,Defense Procurement,Test Flight,Calibration,Quango,https://www.ar.admin.ch/en/home.html
-4B7F5D,R-711,Swiss Air Force,Diamond Aircraft DA42M-NG,DA42,Gov,Neutral,Must Be Nice,Aviatica Militara Svizra,Other Air Forces,https://w.wiki/Diws
-4B7FA7,T-312,Swiss Air Force,Eurocopter AS332 Super Puma,AS32,Gov,Neutral,Chopper,Aviatica Militara Svizra,Other Air Forces,https://w.wiki/Diws
 4B822A,TCSG-551,Turkish Coast Guard,CASA CN-235 100MPA,CN35,Gov,Maritime Patrol,Search And Rescue,Mae West,Coastguard,https://en.sg.gov.tr/
 4B822B,TCSG-552,Turkish Coast Guard,CASA CN-235 100MPA,CN35,Gov,Maritime Patrol,Search And Rescue,Mae West,Coastguard,https://en.sg.gov.tr/
 4B822C,TCSG-553,Turkish Coast Guard,CASA CN-235 100MPA,CN35,Gov,Maritime Patrol,Search And Rescue,Mae West,Coastguard,https://en.sg.gov.tr/
@@ -579,7 +573,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 706054,9K-GGC,Gov of Kuwait,Gulfstream G650,GLF6,Gov,Dictator Alert,Sheikh Nawaf al-Ahmad al-Sabah,President4Life,Dictator Alert,https://data.dictatoralert.org/dictatorships
 706055,9K-GGD,Gov of Kuwait,Gulfstream G650,GLF6,Gov,Dictator Alert,Sheikh Nawaf al-Ahmad al-Sabah,President4Life,Dictator Alert,https://data.dictatoralert.org/dictatorships
 706203,9K-GGA,Gov of Kuwait,Gulfstream G650,GLF6,Gov,Dictator Alert,Sheikh Nawaf al-Ahmad al-Sabah,President4Life,Dictator Alert,https://data.dictatoralert.org/dictatorships
-708021,RDPL-34024,Government of Laos,Xian MA60 600,S55T,Gov,Laos,Thongloun Sisoulith,Government,Governments,https://en.wikipedia.org/wiki/Politics_of_Laos
+708021,RDPL-34024,Government of Laos,Xian MA60 600,MA60,Gov,Laos,Thongloun Sisoulith,Government,Governments,https://en.wikipedia.org/wiki/Politics_of_Laos
 70AE27,9N-RAM,Government of Nepal,AgustaWestland AW.139,A139,Gov,Nepal,Bidhya Devi Bhandari,Government,Governments,https://www.nepal.gov.np
 70C020,A4OSO,Oman Royal Flight,Boeing 747-SP,B74S,Gov,Dictator Alert,Haitham bin Tarik,Free And Fair Elections,Dictator Alert,https://data.dictatoralert.org/dictatorships
 70C04D,A4OOMN,Oman Royal Flight,Boeing 747,B744,Gov,Dictator Alert,Haitham bin Tarik,Free And Fair Elections,Dictator Alert,https://data.dictatoralert.org/dictatorships
@@ -594,6 +588,9 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 70C0BA,A4OAJ,Oman Royal Flight,Airbus ACJ319-133X,A319,Gov,Dictator Alert,Haitham bin Tarik,Free And Fair Elections,Dictator Alert,https://data.dictatoralert.org/dictatorships
 71002D,HZ-SK1,Saudi Ministry of Finance,Gulfstream G400SP,GLF4,Gov,Dictator Alert,Mohammed bin Salman,AbsoluteRuler4Life,Dictator Alert,https://tinyurl.com/ykwkpu5n
 710038,HZ-AKF,Saudi Arabian Airlines,Boeing 777,B772,Gov,Dictator Alert,Mohammed bin Salman,AbsoluteRuler4Life,Dictator Alert,https://tinyurl.com/ykwkpu5n
+710094,HZ-AS44,Saudi Royal Flight,Airbus A320-200,A320,Gov,Dictator Alert,Mohammed bin Salman,AbsoluteRuler4Life,Dictator Alert,https://tinyurl.com/ykwkpu5n
+710096,HZ-AS45,Saudi Royal Flight,Airbus A320-200,A320,Gov,Dictator Alert,Mohammed bin Salman,AbsoluteRuler4Life,Dictator Alert,https://tinyurl.com/ykwkpu5n
+71010B,HZ-124,Saudi Special Flight Services,Airbus A340-200,A342,Gov,Dictator Alert,Mohammed bin Salman,AbsoluteRuler4Life,Dictator Alert,https://tinyurl.com/ykwkpu5n
 710125,HZ-AK44,Gov of Saudi Arabia,Boeing 777-ER,B77W,Gov,Dictator Alert,Mohammed bin Salman,AbsoluteRuler4Life,Dictator Alert,https://tinyurl.com/ykwkpu5n
 71012E,HZ-AK45,Gov of Saudi Arabia,Boeing 777-ER,B77W,Gov,Dictator Alert,Mohammed bin Salman,AbsoluteRuler4Life,Dictator Alert,https://tinyurl.com/ykwkpu5n
 710190,HZ-MF9,Saudi Arabian Government,Boeing 777-ER,B77W,Gov,Dictator Alert,Mohammed bin Salman,AbsoluteRuler4Life,Dictator Alert,https://tinyurl.com/ykwkpu5n
@@ -606,6 +603,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 7101E9,HZ-MF4,Saudi Ministry of Finance,Gulfstream G300,GLF4,Gov,Dictator Alert,Mohammed bin Salman,AbsoluteRuler4Life,Dictator Alert,https://tinyurl.com/ykwkpu5n
 7101F0,HZ-MF5,Saudi Ministry of Finance,Gulfstream G300,GLF4,Gov,Dictator Alert,Mohammed bin Salman,AbsoluteRuler4Life,Dictator Alert,https://tinyurl.com/ykwkpu5n
 7101F1,HZ-WBT7,Kingdom Holding,Boeing 747,B744,Gov,Dictator Alert,Mohammed bin Salman,Free And Fair Elections,Dictator Alert,https://data.dictatoralert.org/dictatorships
+710227,HZ-AS99,Saudi Royal Flight,Airbus ACJ318-100,A318,Gov,Dictator Alert,Mohammed bin Salman,AbsoluteRuler4Life,Dictator Alert,https://tinyurl.com/ykwkpu5n
 71022B,HZ-MF6,Saudi Ministry of Finance,Boeing 737NG,B739,Gov,Dictator Alert,Mohammed bin Salman,AbsoluteRuler4Life,Dictator Alert,https://tinyurl.com/ykwkpu5n
 710321,HZ-HM1A,Gov of Saudi Arabia,Boeing 747,B743,Gov,Dictator Alert,Mohammed bin Salman,AbsoluteRuler4Life,Dictator Alert,https://tinyurl.com/ykwkpu5n
 710322,HZ-HM1B,Gov of Saudi Arabia,Boeing 747-SP,B74S,Gov,Dictator Alert,Mohammed bin Salman,AbsoluteRuler4Life,Dictator Alert,https://tinyurl.com/ykwkpu5n
@@ -644,7 +642,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 7277CF,P-671,Air Koryo,Antonov An-148,A148,Gov,Dictator Alert,Kim Jong-un,President4Life,Dictator Alert,https://youtu.be/Rsz-_fgWspo
 7277D0,P-672,Air Koryo,Antonov An-148,A148,Gov,Dictator Alert,Kim Jong-un,President4Life,Dictator Alert,https://youtu.be/Rsz-_fgWspo
 72785D,P-813,Air Koryo,Tupolev Tu-134B-3,T134,Gov,Dictator Alert,Kim Jong-un,President4Life,Dictator Alert,https://youtu.be/Rsz-_fgWspo
-7278A1,p-881,Air Koryo,Ilyushin IL-62M,IL62,Gov,Dictator Alert,Kim Jong-un,President4Life,Dictator Alert,https://youtu.be/Rsz-_fgWspo
+7278A1,P-881,Air Koryo,Ilyushin IL-62M,IL62,Gov,Dictator Alert,Kim Jong-un,President4Life,Dictator Alert,https://youtu.be/Rsz-_fgWspo
 7278A2,P-882,Government Of North Korea,Ilyushin IL-62M,IL62,Gov,Dictator Alert,Kim Jong-un,President4Life,Dictator Alert,https://youtu.be/Rsz-_fgWspo
 7278A5,P-885,Air Koryo,Ilyushin IL-62M,IL62,Gov,Dictator Alert,Kim Jong-un,President4Life,Dictator Alert,https://youtu.be/Rsz-_fgWspo
 7278C2,P-914,Air Koryo,Ilyushin IL-76M,IL76,Gov,Dictator Alert,Kim Jong-un,Free And Fair Elections,Dictator Alert,https://youtu.be/Rsz-_fgWspo
@@ -764,7 +762,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 8408F7,JA02FD,Kyoto City Fire Dept,AS365 N3 Dauphin,AS65,Gov,Firebird,Air Attack,Wildfire,Aerial Firefighter,https://www.city.kyoto.lg.jp/shobo/page/0000002888.html
 845BF6,JA10KC,Kitakyushu Fire Dept,AS365 N3 Dauphin,AS65,Gov,Firebird,Air Attack,Wildfire,Aerial Firefighter,https://www.city.kitakyushu.lg.jp/shoubou/shoubou.html
 845E9C,JA119E,Tokyo Fire Department,AS365 N3 Dauphin,AS65,Gov,Flying Fire Extinguisher,Air Attack,Wildfire,Aerial Firefighter,https://w.wiki/4mcq
-845EAE,JA119Y,Tokyo Fire Department,Eurocopter EC225 LP,EC35,Gov,Flying Fire Extinguisher,Air Attack,Wildfire,Aerial Firefighter,https://w.wiki/4mcq
+845EAE,JA119Y,Tokyo Fire Department,Eurocopter EC225 LP,EC25,Gov,Flying Fire Extinguisher,Air Attack,Wildfire,Aerial Firefighter,https://w.wiki/4mcq
 846B07,JA14TD,Tokyo Fire Dept,AgustaWestland AW.139,A139,Gov,Flying Fire Extinguisher,Air Attack,Wildfire,Aerial Firefighter,https://w.wiki/4mcq
 847694,JA181A,Japan Coast Guard,Bell 505 Jet Ranger X,B505,Gov,Maritime Patrol,Search And Rescue,Mae West,Coastguard,https://www.kaiho.mlit.go.jp/e/index_e.html
 8476B6,JA182A,Japan Coast Guard,Bell 505 Jet Ranger X,B505,Gov,Maritime Patrol,Search And Rescue,Mae West,Coastguard,https://www.kaiho.mlit.go.jp/e/index_e.html
@@ -907,7 +905,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 898056,P2-PNG,Papua New Guinea Government,B350 Super King Air,B350,Gov,Papua New Guinea,James Marape,Government,Governments,https://en.wikipedia.org/wiki/Papua_New_Guinea
 8A0002,A-001,Government of Indonesia,Boeing 737-BBJ,B737,Gov,Indonesia,Joko Widodo,Government,Governments,https://w.wiki/B6WQ
 8A0452,PK-GIG,Indonesia Presidential Flight,Boeing 777-3ER,B77W,Gov,Indonesia,Joko Widodo,Government,Governments,https://w.wiki/B6WQ
-A00001,N1,Federal Aviation Administration,Gulfstream G-IV,GLF4,Gov,Number 1,FAA,Vanity Plate,Vanity Plate,https://www.faa.gov
+A00001,N1,Federal Aviation Administration,Cessna Citation Sovereign+,C680,Gov,Number 1,FAA,Vanity Plate,Vanity Plate,https://www.faa.gov
 A00195,N1SC,South Carolina Aeronautics Commission,Beechcraft King Air 350,B350,Gov,Safety Committee,Not a Bus,Airport Overlords,Governments,https://aeronautics.sc.gov/
 A001DE,N1VA,Virginia Department of Aviation,Beechcraft Super King Air 350,B350,Gov,Bizjet,Must Be Nice,Sic Semper Tyrannis,Governments,https://doav.virginia.gov/
 A006AF,N100WG,Total Helicopters Unlimited (DOJ),Bell 429 GlobalRanger,B429,Gov,US Dept Of Justice,Eye In The Sky,Surveillance,Oxcart,https://www.justice.gov
@@ -1216,8 +1214,8 @@ A631D8,N499DF,Cal Fire,Bell UH-1H Iroquois,UH1,Gov,Flying Fire Extinguisher,Air 
 A638AD,N50MC,City of New Orleans,Bell 505 Jet Ranger X,B505,Gov,Bug Stomper,We Endanger Species,Aerial Sprayer,Dogs with Jobs,https://nola.gov/mosquito/
 A64465,N5025,Central Intelligence Agency,CASA CN-235,CN35,Gov,CIA,Covert,Up To No Good,Oxcart,https://www.therenditionproject.org.uk/flights/companies/index.html
 A64F93,N5055J,Florida State Guard,Beechcraft King Air 350,B350,Gov,Eye In The Sky,Florida State Guard,Surveillance,Papers Please,https://registry.faa.gov/aircraftinquiry/Search/NNumberResult?NNumberTxt=5055J
-A65179,N506NU,NASA,AeroVironmentAN/FQM-117b,UAV,Gov,SCE To Aux,UAV,Ames Research Center,Distinctive,https://www.nasa.gov
-A65530,N507NU,NASA,AeroVironmentAN/FQM-117b,UAV,Gov,SCE To Aux,UAV,Ames Research Center,Distinctive,https://www.nasa.gov
+A65179,N506NU,NASA,AeroVironmentAN/FQM-117b,DRON,Gov,SCE To Aux,UAV,Ames Research Center,Distinctive,https://www.nasa.gov
+A65530,N507NU,NASA,AeroVironmentAN/FQM-117b,DRON,Gov,SCE To Aux,UAV,Ames Research Center,Distinctive,https://www.nasa.gov
 A660F6,N51VE,LoveFrom Inc,Gulfstream G500,GLF5,Gov,Jony Ive,LoveFrom,Vanity Plate,Vanity Plate,https://en.wikipedia.org/wiki/Jony_Ive
 A66261,N510KS,National Aircraft Leasing (DOJ),Cessna 182T Skylane,C182,Gov,US Dept Of Justice,Covert,Surveillance,Oxcart,https://www.justice.gov
 A66477,N5105A,Pallas Aviation,LM-130J Hercules,C30J,Gov,CIA Front,Special Operations,Up To No Good,Hired Gun,https://www.pallasaviation.com/
@@ -1859,7 +1857,6 @@ AE4E01,6049,United States Coast Guard,Sikorsky MH-60T Jayhawk,H60,Gov,Maritime P
 AE4E02,6050,United States Coast Guard,Sikorsky MH-60T Jayhawk,H60,Gov,Maritime Patrol,Search And Rescue,Mae West,Coastguard,https://w.wiki/8wc3
 AE4E03,6051,United States Coast Guard,Sikorsky MH-60T Jayhawk,H60,Gov,Maritime Patrol,Search And Rescue,Mae West,Coastguard,https://w.wiki/8wc3
 AE503D,09-0540,USAF,Boeing C-40C,B737,Gov,VIP,Office In The Sky,Not A Bus,Governments,https://w.wiki/7wDu
-AE5394,12-20500,United States Army,Sikorsky UH-60M,H60,Gov,Get To The Choppa,Utility,Troop Transport,Toy Soldiers,https://w.wiki/3nxX
 AE5641,86-24558,Department of Homeland Security,Sikorsky UH-60A Black Hawk,H60,Gov,DHS,Covert,Surveillance,Oxcart,https://www.justice.gov
 AE5642,86-24548,US Customs and Border Protection,Sikorsky UH-60 Black Hawk,H60,Gov,Border Patrol,CBP,Air And Marine Operations,Papers Please,https://wiki.radioreference.com/index.php/CBP_Office_of_Air_and_Marine
 AE57D1,2007,United States Coast Guard,Lockheed HC-130J Hercules,C30J,Gov,Maritime Patrol,Search And Rescue,Mae West,Coastguard,https://w.wiki/Diw$
@@ -1867,7 +1864,6 @@ AE57D2,2008,United States Coast Guard,Lockheed HC-130J Hercules,C30J,Gov,Maritim
 AE57D3,2009,United States Coast Guard,Lockheed HC-130J Hercules,C30J,Gov,Maritime Patrol,Search And Rescue,Mae West,Coastguard,https://w.wiki/Diw$
 AE57D4,2010,United States Coast Guard,Lockheed HC-130J Hercules,C30J,Gov,Maritime Patrol,Search And Rescue,Mae West,Coastguard,https://w.wiki/Diw$
 AE57D5,2011,United States Coast Guard,Lockheed HC-130J Hercules,C30J,Gov,Maritime Patrol,Search And Rescue,Mae West,Coastguard,https://w.wiki/Diw$
-AE5D37,16-20814,United States Army,Sikorsky UH-60M,H60,Gov,Get To The Choppa,Utility,Troop Transport,Toy Soldiers,https://w.wiki/3nxX
 AE5DEB,2012,United States Coast Guard,Lockheed HC-130J Hercules,C30J,Gov,Maritime Patrol,Search And Rescue,Mae West,Coastguard,https://w.wiki/Diw$
 AE5DEC,2013,United States Coast Guard,Lockheed HC-130J Hercules,C30J,Gov,Maritime Patrol,Search And Rescue,Mae West,Coastguard,https://w.wiki/Diw$
 AE5DED,2014,United States Coast Guard,Lockheed HC-130J Hercules,C30J,Gov,Maritime Patrol,Search And Rescue,Mae West,Coastguard,https://w.wiki/Diw$
@@ -1897,8 +1893,8 @@ C0095E,C-FDOF,Canadian Coast Guard,Bell 212,B212,Gov,Maritime Patrol,Search And 
 C00968,C-FDOP,Canadian Coast Guard,Bell 212,B212,Gov,Maritime Patrol,Search And Rescue,Mae West,Coastguard,https://www.ccg-gcc.gc.ca/index-eng.html
 C015C6,C-FIGJ,Province of Newfoundland,Bombardier CL-415 T,CL2T,Gov,Super Scooper,Air Attack,Wildfire,Aerial Firefighter,https://www.gov.nl.ca
 C01B5B,C-FKJI,Mag Aerospace,B200 Super King Air,BE20,Gov,Flying Fire Extinguisher,Air Attack,Wildfire,Aerial Firefighter,http://www.magaero.ca
-C01FFD,C-FMCY,United Nations,Mitsubushi CRJ-200LR,CRJ2,Gov,United Nations,World Police,International Peace,Quango,https://www.un.org/en
-C021CE,C-FMUV,United Nations,Mitsubushi CRJ-200LR,CRJ2,Gov,United Nations,World Police,International Peace,Quango,https://www.un.org/en
+C01FFD,C-FMCY,United Nations,Mitsubishi CRJ-200LR,CRJ2,Gov,United Nations,World Police,International Peace,Quango,https://www.un.org/en
+C021CE,C-FMUV,United Nations,Mitsubishi CRJ-200LR,CRJ2,Gov,United Nations,World Police,International Peace,Quango,https://www.un.org/en
 C02341,C-FNJC,Province of Newfoundland,Bombardier CL-415 T,CL2T,Gov,Super Scooper,Air Attack,Wildfire,Aerial Firefighter,https://www.gov.nl.ca
 C02568,C-FOEH,Government of Ontario,DHC-2 Beaver Turbo,DHC2,Gov,Ontario,To Be Faaaaaaaaaaaaaaaaaaair,Government,Governments,https://www.ontario.ca
 C02572,C-FOER,Government of Ontario,DHC-2 Beaver Turbo,DHC2,Gov,Ontario,To Be Faaaaaaaaaaaaaaaaaaair,Government,Governments,https://www.ontario.ca
@@ -1906,17 +1902,17 @@ C02575,C-FOEU,Government of Ontario,DHC-2 Beaver Turbo,DHC2,Gov,Ontario,To Be Fa
 C02577,C-FOEW,Government of Ontario,DHC-2 Beaver Turbo,DHC2,Gov,Ontario,To Be Faaaaaaaaaaaaaaaaaaair,Government,Governments,https://www.ontario.ca
 C02583,C-FOFI,Province of Newfoundland,Bombardier CL-415 T,CL2T,Gov,Super Scooper,Air Attack,Wildfire,Aerial Firefighter,https://www.gov.nl.ca
 C0267F,C-FOPA,Government of Ontario,DHC-2 Beaver Turbo,DHC2,Gov,Ontario,To Be Faaaaaaaaaaaaaaaaaaair,Government,Governments,https://www.ontario.ca
-C02685,C-FOPG,Government of Ontario,DHC-2 Beaver Turbo,DHC2,Gov,Ontario,To Be Faaaaaaaaaaaaaaaaaaair,Government,Governments,https://www.ontario.ca
-C02687,C-FOPI,Government of Ontario,DHC-2 Beaver Turbo,DHC2,Gov,Ontario,To Be Faaaaaaaaaaaaaaaaaaair,Government,Governments,https://www.ontario.ca
-C02688,C-FOPJ,Government of Ontario,DHC-2 Beaver Turbo,DHC2,Gov,Ontario,To Be Faaaaaaaaaaaaaaaaaaair,Government,Governments,https://www.ontario.ca
+C02685,C-FOPG,Government of Ontario,DHC-6 Twin Otter 300,DHC6,Gov,Ontario,To Be Faaaaaaaaaaaaaaaaaaair,Government,Governments,https://www.ontario.ca
+C02687,C-FOPI,Government of Ontario,DHC-6 Twin Otter 300,DHC6,Gov,Ontario,To Be Faaaaaaaaaaaaaaaaaaair,Government,Governments,https://www.ontario.ca
+C02688,C-FOPJ,Government of Ontario,DHC-6 Twin Otter 300,DHC6,Gov,Ontario,To Be Faaaaaaaaaaaaaaaaaaair,Government,Governments,https://www.ontario.ca
 C028B7,C-FPKW,Province of Saskatchewan,Canadair CL-215,CL2T,Gov,Super Scooper,Air Attack,Wildfire,Aerial Firefighter,https://www.saskatchewan.ca
 C03194,C-FSUD,Ventura County Fire Department,Turbo Commander 690B,AC90,Gov,Flying Fire Extinguisher,Air Attack,Wildfire,Aerial Firefighter,http://www.magaero.ca
 C03489,C-FTXG,Government of Quebec,Canadair CL-215,CL2P,Gov,Super Scooper,Air Attack,Wildfire,Aerial Firefighter,https://www.quebec.ca/en
 C0348C,C-FTXJ,Government of Quebec,Canadair CL-215,CL2P,Gov,Super Scooper,Air Attack,Wildfire,Aerial Firefighter,https://www.quebec.ca/en
 C0348D,C-FTXK,Government of Quebec,Canadair CL-215,CL2P,Gov,Super Scooper,Air Attack,Wildfire,Aerial Firefighter,https://www.quebec.ca/en
-C03C69,C-FWWU,United Nations,Mitsubushi CRJ-200LR,CRJ2,Gov,United Nations,World Police,International Peace,Quango,https://www.un.org/en
-C03D75,C-FXHC,United Nations,Mitsubushi CRJ-200LR,CRJ2,Gov,United Nations,World Police,International Peace,Quango,https://www.un.org/en
-C03DE2,C-FXLH,United Nations,Mitsubushi CRJ-200LR,CRJ2,Gov,United Nations,World Police,International Peace,Quango,https://www.un.org/en
+C03C69,C-FWWU,United Nations,Mitsubishi CRJ-200LR,CRJ2,Gov,United Nations,World Police,International Peace,Quango,https://www.un.org/en
+C03D75,C-FXHC,United Nations,Mitsubishi CRJ-200LR,CRJ2,Gov,United Nations,World Police,International Peace,Quango,https://www.un.org/en
+C03DE2,C-FXLH,United Nations,Mitsubishi CRJ-200LR,CRJ2,Gov,United Nations,World Police,International Peace,Quango,https://www.un.org/en
 C041A7,C-FYWK,Province of Newfoundland,Bombardier CL-415 T,CL2T,Gov,Super Scooper,Air Attack,Wildfire,Aerial Firefighter,https://www.gov.nl.ca
 C041AB,C-FYWO,Province of Saskatchewan,Canadair CL-215,CL2P,Gov,Super Scooper,Air Attack,Wildfire,Aerial Firefighter,https://www.saskatchewan.ca
 C041AC,C-FYWP,Buffalo Airways,Canadair CL-215,CL2P,Gov,Super Scooper,Air Attack,Wildfire,Aerial Firefighter,https://buffaloairways.com/fire-suppression
@@ -1959,10 +1955,10 @@ C04D58,C-GDHN,Province of Northwest Territories,Canadair CL-215,CL2T,Gov,Super S
 C04DBB,C-GDLI,Government of Quebec,Bombardier Challenger 601,CL60,Gov,Quebec,Être Juuuuuussste,Government,Governments,https://www.quebec.ca
 C0537E,C-GFQB,Government of Quebec,Canadair CL-215,CL2T,Gov,Super Scooper,Air Attack,Wildfire,Aerial Firefighter,https://www.quebec.ca/en
 C058DE,C-GHQZ,United Nations,DHC-8-100,DH8A,Gov,United Nations,World Police,International Peace,Quango,https://www.un.org/en
-C05C30,C-GIXR,United Nations,Mitsubushi CRJ-200ER,CRJ2,Gov,United Nations,World Police,International Peace,Quango,https://www.un.org/en
-C05C32,C-GIXT,United Nations,Mitsubushi CRJ-200ER,CRJ2,Gov,United Nations,World Police,International Peace,Quango,https://www.un.org/en
+C05C30,C-GIXR,United Nations,Mitsubishi CRJ-200ER,CRJ2,Gov,United Nations,World Police,International Peace,Quango,https://www.un.org/en
+C05C32,C-GIXT,United Nations,Mitsubishi CRJ-200ER,CRJ2,Gov,United Nations,World Police,International Peace,Quango,https://www.un.org/en
 C05D93,C-GJLI,Mag Aerospace,B200 Super King Air,BE20,Gov,Flying Fire Extinguisher,Air Attack,Wildfire,Aerial Firefighter,http://www.magaero.ca
-C05F00,C-GJZJ,United Nations,Mitsubushi CRJ-200ER,CRJ2,Gov,United Nations,World Police,International Peace,Quango,https://www.un.org/en
+C05F00,C-GJZJ,United Nations,Mitsubishi CRJ-200ER,CRJ2,Gov,United Nations,World Police,International Peace,Quango,https://www.un.org/en
 C0645E,C-GMAF,Air Spray,Canadair CL-215,CL2P,Gov,Super Scooper,Air Attack,Wildfire,Aerial Firefighter,https://www.airspray.com
 C06463,C-GMAK,Air Spray,Canadair CL-215,CL2T,Gov,Super Scooper,Air Attack,Wildfire,Aerial Firefighter,https://www.airspray.com
 C064F1,C-GMFW,Air Spray,Bombardier CL-415 T,CL2T,Gov,Super Scooper,Air Attack,Wildfire,Aerial Firefighter,https://www.airspray.com
@@ -1972,9 +1968,9 @@ C064F4,C-GMFZ,Air Spray,Bombardier CL-415 T,CL2T,Gov,Super Scooper,Air Attack,Wi
 C06743,C-GNCS,Buffalo Airways,Canadair CL-215,CL2P,Gov,Super Scooper,Air Attack,Wildfire,Aerial Firefighter,https://buffaloairways.com/fire-suppression
 C06820,C-GNLF,Gov of Newfoundland and Labrador,B350C Super King Air,B350,Gov,Newfoundland And Labrador,Canada,Government,Governments,https://www.newfoundlandlabrador.com
 C06829,C-GNLO,Gov of Newfoundland and Labrador,B350C Super King Air,B350,Gov,Newfoundland And Labrador,Canada,Government,Governments,https://www.newfoundlandlabrador.com
-C06A3D,C-GOGA,Government of Ontario,DHC-2 Beaver Turbo,DHC2,Gov,Ontario,To Be Faaaaaaaaaaaaaaaaaaair,Government,Governments,https://www.ontario.ca
-C06A3E,C-GOGB,Government of Ontario,DHC-2 Beaver Turbo,DHC2,Gov,Ontario,To Be Faaaaaaaaaaaaaaaaaaair,Government,Governments,https://www.ontario.ca
-C06A3F,C-GOGC,Government of Ontario,DHC-2 Beaver Turbo,DHC2,Gov,Ontario,To Be Faaaaaaaaaaaaaaaaaaair,Government,Governments,https://www.ontario.ca
+C06A3D,C-GOGA,Government of Ontario,DHC-6 Twin Otter 300,DHC6,Gov,Ontario,To Be Faaaaaaaaaaaaaaaaaaair,Government,Governments,https://www.ontario.ca
+C06A3E,C-GOGB,Government of Ontario,DHC-6 Twin Otter 300,DHC6,Gov,Ontario,To Be Faaaaaaaaaaaaaaaaaaair,Government,Governments,https://www.ontario.ca
+C06A3F,C-GOGC,Government of Ontario,DHC-6 Twin Otter 300,DHC6,Gov,Ontario,To Be Faaaaaaaaaaaaaaaaaaair,Government,Governments,https://www.ontario.ca
 C06A40,C-GOGD,Ontario MNR Aviation Service,Bombardier CL-415 T,CL2T,Gov,Super Scooper,Air Attack,Wildfire,Aerial Firefighter,https://www.ontario.ca/page/aviation-services
 C06A41,C-GOGE,Ontario MNR Aviation Service,Bombardier CL-415 T,CL2T,Gov,Super Scooper,Air Attack,Wildfire,Aerial Firefighter,https://www.ontario.ca/page/aviation-services
 C06A42,C-GOGF,Ontario MNR Aviation Service,Bombardier CL-415 T,CL2T,Gov,Super Scooper,Air Attack,Wildfire,Aerial Firefighter,https://www.ontario.ca/page/aviation-services
@@ -2005,7 +2001,6 @@ C07B3F,C-GURM,Government of Quebec,DHC-8-315Q,DH8C,Gov,Quebec,Être Juuuuuussste
 C2B355,15001,Royal Canadian Air Force,Airbus CC-150 304/MRTT,A310,Gov,Justin Trudeau,Government,To Be Faaaaaaaaaaaaaaaaaaair,Governments,https://w.wiki/9Jrr
 C87F00,NZ7571,Royal New Zealand Air Force,Boeing 757,B752,Gov,New Zealand,Jacinda Ardern,Government,Governments,https://www.newzealand.com
 C87F01,NZ7572,Royal New Zealand Air Force,Boeing 757,B752,Gov,New Zealand,Jacinda Ardern,Government,Governments,https://www.newzealand.com
-C87F04,NZ7003,Royal New Zealand Air Force,Lockheed C-130H Hercules,C130,Gov,Cargo,Tactical Airlift,Te Tauaarangi o Aotearoa,Other Air Forces,https://w.wiki/4tZv
 E01111,LQ-OEI,Government Province of La Pampa,Turbo Commander,AC90,Gov,Argentina,Alberto Fernandez,Government,Governments,https://en.wikipedia.org/wiki/La_Pampa_Province
 E17283,LV-WJC,Government of Santa Fe,AgustaWestland AW.109,A109,Gov,Santa Fe,Omar Perotti,Government,Governments,https://www.santafenm.gov
 E2006C,GN-925,Argentine National Guard,EC135 T2,EC35,Gov,Maritime Patrol,Search And Rescue,Mae West,Coastguard,https://w.wiki/4mcb
