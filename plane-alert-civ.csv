@@ -507,7 +507,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 4005A9,G-ETPK,Empire Test Pilots School,Avro 146-RJ70,RJ70,Civ,Flying Classroom,Training Wheels,Whisper Jet,Watch Me Fly,https://tinyurl.com/2nuwh64z
 400778,G-SWRD,2 Excel Aviation,Boeing 737 VIP,B733,Civ,Man Made Climate Change,Boeing Business Jet,Climate Crisis,Climate Crisis,https://www.2excelaviation.com/our-activity
 40081A,G-LUXE,Meteorological Research Flight,BAe 146-301,B463,Civ,Weather Recon,Measuring Stick,Nice Weather For Ducks,Dogs with Jobs,https://www.faam.ac.uk
-400871,G-EPTL,Empire Test Pilots School,Avro 146-RJ70,RJ70,Civ,Flying Classroom,Training Wheels,Whisper Jet,Watch Me Fly,https://tinyurl.com/2nuwh64z
+400871,G-ETPL,Empire Test Pilots School,Avro 146-RJ70,RJ70,Civ,Flying Classroom,Training Wheels,Whisper Jet,Watch Me Fly,https://tinyurl.com/2nuwh64z
 4008A7,G-NIHM,Northern Ireland Air Ambulance,Eurocopter EC135 T2+,EC35,Civ,Air Ambo,Medical Evac,Saving Lives,Flying Doctors,https://airambulanceni.org/
 4008A8,G-SCAA,Scotlands Charity Air Ambulance,Eurocopter EC135 T1,EC35,Civ,Air Ambo,Medical Evac,Saving Lives,Flying Doctors,https://www.scaa.org.uk/
 4008BA,G-OFOM,Formula One Management,BAe 146 100,B461,Civ,Formula 1,Lews Hamilton,Crash Verstappen,As Seen on TV,https://www.formula1.com
@@ -1332,7 +1332,7 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 4407F5,OE-FAS,The Flying Bulls,Dassault-Breguet Alpha Jet,AJET,Civ,Already Has Wings,Display Team,Aerobatics,Aerobatic Teams,https://www.flyingbulls.at/en
 440834,OE-IGL,Glock Aviation,Bombardier Global Express 6000,GLEX,Civ,Polymer Perfection,Austrian Engineering,Bizjet,As Seen on TV,https://w.wiki/AwSH
 440836,OE-FDM,The Flying Bulls,Dassault-Breguet Alpha Jet,AJET,Civ,Already Has Wings,Display Team,Aerobatics,Aerobatic Teams,https://www.flyingbulls.at/en
-440886,OE-ETV,The Flying Bulls,Eurocopter AS350 Squirrel,AS50,Civ,Chopper,Display Team,Aerobatics,Aerobatic Teams,https://www.flyingbulls.at/en
+440886,OE-XTV,The Flying Bulls,Eurocopter AS350 Squirrel,AS50,Civ,Chopper,Display Team,Aerobatics,Aerobatic Teams,https://www.flyingbulls.at/en
 440888,OE-IPE,Vladimir Potanin,Gulfstream G550,GLF5,Civ,Oligarch,Dirty Money,Disgusting Excess,Oligarch,https://w.wiki/DixP
 440890,OE-GKW,Tyrol Air Ambulance,IAI 1125 Astra SP,ASTR,Civ,Air Ambo,Medical Evac,Saving Lives,Flying Doctors,https://www.taa.at/en/air-ambulance
 440891,OE-GBE,Tyrol Air Ambulance,IAI 1125 Astra SPX,ASTR,Civ,Air Ambo,Medical Evac,Saving Lives,Flying Doctors,https://www.taa.at/en/air-ambulance
@@ -2973,7 +2973,7 @@ A3DC4E,N348PC,Guardian Flight,Pilatus PC-12 45,PC12,Civ,Air Ambo,Medical Evac,Sa
 A3DED3,N349AX,Airborne Tactical Advantage,Hawker Hunter F.58,HUNT,Civ,Aggressor Squadron,Callsign Viper,Broke The Hard Deck,Hired Gun,https://atacusa.com/
 A3DEFB,N349CM,Amerijet International,Boeing 767-323(ER)(BDSF/W),B763,Civ,Guantanamo,GTMO,Offshore Detention,Hired Gun,https://w.wiki/CzEu
 A3E2DF,N35EG,Chatfield Air Ambulance,Learjet 35A,LJ35,Civ,Air Ambo,Medical Evac,Saving Lives,Flying Doctors,http://www.chatfieldairambulanceinc.com/
-A3E458,N34VJ,Frayer Jets 6,Cirrus Jet Vision SF50,SF50,Civ,Safe Return,CAPS,Backpack Tadpole V-Jet,Joe Cool,https://w.wiki/B3L6
+A3E458,N35VJ,Frayer Jets 6,Cirrus Jet Vision SF50,SF50,Civ,Safe Return,CAPS,Backpack Tadpole V-Jet,Joe Cool,https://w.wiki/B3L6
 A3E4E3,N350AX,Airborne Tactical Advantage,Armstrong Whitworth Hunter F.6A,HUNT,Civ,Aggressor Squadron,Callsign Viper,Broke The Hard Deck,Hired Gun,https://atacusa.com/
 A3E4FB,N350BW,Metrea,B350 Super King Air,B350,Civ,Surveillance,Covert,Spyplane,Oxcart,https://meta.aero/msa
 A3E5C2,N350KV,Metrea,B350 Super King Air,B350,Civ,Surveillance,Covert,Spyplane,Oxcart,https://meta.aero/msa
@@ -3950,7 +3950,7 @@ A999DF,N718BA,Boeing,Boeing 747 Dreamlifter,BLCF,Civ,Absolute Unit,How Does It F
 A99A86,N718HT,Helicopter Transport Services,CH-54B Tarhe,S64,Civ,Skycrane,Thunderbird 2,Heavy Lift,Big Hello,https://w.wiki/B3LE
 A99A8D,N718J,Waller County Aviation Museum,PZL-Mielec TS-11 Iskra,TS11,Civ,Training Wheels,Jet Trainer,Made in Poland,Historic,https://en.wikipedia.org/wiki/PZL_TS-11_Iskra
 A99DEB,N719EL,DFS Furniture Company,Beechjet 400XP,BE40,Civ,Sale Must End Soon,Reduced,Buy Now Pay Forever,As Seen on TV,https://youtu.be/DGkhTEZWle4
-A99E3D,N917HT,Helicopter Transport Services,CH-54B Tarhe,S64,Civ,Skycrane,Thunderbird 2,Heavy Lift,Big Hello,https://w.wiki/B3LE
+A99E3D,N719HT,Helicopter Transport Services,CH-54B Tarhe,S64,Civ,Skycrane,Thunderbird 2,Heavy Lift,Big Hello,https://w.wiki/B3LE
 A9A037,N71924,Keystone Aerial Surveys,Cessna TU206C Turbo Stationair,T206,Civ,Aerial Survey,Measuring Stick,Trundle Wheel,Ptolemy would be proud,https://www.kasurveys.com/
 A9A086,N7195C,Private,Grumman F7F-3 Tigercat,TCAT,Civ,War Bird,Shiny,Green Cowlings,Historic,https://w.wiki/FjP6
 A9A44D,N720HT,Helicopter Transport Services,CH-54B Tarhe,S64,Civ,Skycrane,Thunderbird 2,Heavy Lift,Big Hello,https://w.wiki/B3LE
@@ -4308,7 +4308,7 @@ AC494E,N891CS,Reach Air Medical,Eurocopter EC135,EC35,Civ,Air Ambo,Medical Evac,
 AC4D05,N892CS,Calstar,Eurocopter EC135,EC35,Civ,Air Ambo,Medical Evac,Saving Lives,Flying Doctors,https://calstar.org
 AC5632,N894WP,Private,DHC-1 Chipmunk 22,DHC1,Civ,Air Experience Flight,Jump Johnny Jump,Air Training Corps,Jump Johnny Jump,https://youtu.be/JMz_gONS8X0
 AC59ED,N895WT,Dynamic Chemical Solutions,Cirrus Jet Vision SF50,SF50,Civ,Safe Return,CAPS,Backpack Tadpole V-Jet,Joe Cool,https://w.wiki/B3L6
-AC5BDE,N604CP,Civil Air Patrol,Textron Aviation 182T,C182,Civ,Air Force Auxiliary,Search and Rescue,Flying Vigilantes,CAP,https://w.wiki/8odd
+AC5BDE,N896CP,Civil Air Patrol,Textron Aviation 182T,C182,Civ,Air Force Auxiliary,Search and Rescue,Flying Vigilantes,CAP,https://w.wiki/8odd
 AC5CA3,N896LL,Milton S Hershey Medical Center,Eurocopter AS365 N3 Dauphin,AS65,Civ,Air Ambo,Medical Evac,Chocolate,Flying Doctors,https://w.wiki/CAGn
 AC606C,N897MD,Aero Air,Cessna Citation M2,C25M,Civ,Air Ambo,Medical Evac,Saving Lives,Flying Doctors,https://www.aeroair.com/
 AC6089,N897NH,Banco General SA,Cessna Citation CJ4,C25C,Civ,Aaaaaaaand its gone,Bunch of Bankers,Scrooge McDuck,As Seen on TV,https://www.bgeneral.com/

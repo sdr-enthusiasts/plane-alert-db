@@ -2645,8 +2645,8 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 43C7D9,ZK562,Royal Air Force,Boeing-Vertol Chinook HC6,H47,Mil,Choppa,Wocka Wocka,Twin Rotor,RAF,https://www.raf.mod.uk
 43C7DA,ZK563,Royal Air Force,Boeing-Vertol Chinook HC6,H47,Mil,Choppa,Wocka Wocka,Twin Rotor,RAF,https://www.raf.mod.uk
 43C7DD,ZZ102,Royal Norwegian Air Force,EH-101 Merlin Mk612,EH10,Mil,Helicopter,Whirly Bird,Luftforsvaret,Other Air Forces,https://w.wiki/4ns$
-43C87A,Tactical,Royal Air Force,Thales Watchkeeper WK450,UAV,Mil,UAV,Border Patrol,Uphold The Public Trust,UAV,https://en.wikipedia.org/wiki/Thales_Watchkeeper_WK450
-43C883,Tactical,Royal Air Force,Thales Watchkeeper WK450,UAV,Mil,UAV,Border Patrol,Uphold The Public Trust,UAV,https://en.wikipedia.org/wiki/Thales_Watchkeeper_WK450
+43C87A,WK036,Royal Air Force,Thales Watchkeeper WK450,UAV,Mil,UAV,Border Patrol,Uphold The Public Trust,UAV,https://en.wikipedia.org/wiki/Thales_Watchkeeper_WK450
+43C883,WK045,Royal Air Force,Thales Watchkeeper WK450,UAV,Mil,UAV,Border Patrol,Uphold The Public Trust,UAV,https://en.wikipedia.org/wiki/Thales_Watchkeeper_WK450
 43C8B3,ZM300,Royal Air Force,Grob Prefect T1,G12T,Mil,Flying Classroom,Training Wheels,L-Plate,RAF,https://www.raf.mod.uk
 43C8B4,ZM301,Royal Air Force,Grob Prefect T1,G12T,Mil,Flying Classroom,Training Wheels,L-Plate,RAF,https://www.raf.mod.uk
 43C8B5,ZM302,Royal Air Force,Grob Prefect T1,G12T,Mil,Flying Classroom,Training Wheels,L-Plate,RAF,https://www.raf.mod.uk
@@ -3261,8 +3261,8 @@ $ICAO,$Registration,$Operator,$Type,$ICAO Type,#CMPG,$Tag 1,$#Tag 2,$#Tag 3,Cate
 48D920,036,Polish Air Force,PZL-Okecie PZL-130 Orlik,PZ3T,Mil,Basic Trainer,Turboprop,Sily Powietrzne,Other Air Forces,https://w.wiki/4nEo
 48D922,045,Polish Air Force,PZL-130 Orlik,PZ3T,Mil,Basic Trainer,Turboprop,Sily Powietrzne,Other Air Forces,https://w.wiki/4nEo
 48D923,049,Polish Air Force,PZL-130 Orlik,PZ3T,Mil,Basic Trainer,Turboprop,Sily Powietrzne,Other Air Forces,https://w.wiki/4nEo
-48D962,3401,Polish Air Force,Saab 340AEW,SF34,Mil,Airborne Early Warning,Eye In The Sky,AESA Radar,Oxcart,https://en.wikipedia.org/wiki/Saab_340_AEW%26C
-48D963,3402,Polish Air Force,Saab 340AEW,SF34,Mil,Airborne Early Warning,Eye In The Sky,AESA Radar,Oxcart,https://en.wikipedia.org/wiki/Saab_340_AEW%26C
+48D962,3402,Polish Air Force,Saab 340AEW,SF34,Mil,Airborne Early Warning,Eye In The Sky,AESA Radar,Oxcart,https://en.wikipedia.org/wiki/Saab_340_AEW%26C
+48D963,3401,Polish Air Force,Saab 340AEW,SF34,Mil,Airborne Early Warning,Eye In The Sky,AESA Radar,Oxcart,https://en.wikipedia.org/wiki/Saab_340_AEW%26C
 48D9C5,83,Polish Air Force,Mikoyan MiG-29/33/35,MG29,Mil,Jet Fighter,Fulcrum,Sily Powietrzne,Other Air Forces,https://w.wiki/4nEo
 48D9CB,42,Polish Air Force,Mikoyan MiG-29/33/35,MG29,Mil,Jet Fighter,Fulcrum,Sily Powietrzne,Other Air Forces,https://w.wiki/4nEo
 48D9CC,115,Polish Air Force,Mikoyan MiG-29/33/35,MG29,Mil,Jet Fighter,Fulcrum,Sily Powietrzne,Other Air Forces,https://w.wiki/4nEo
@@ -4213,7 +4213,7 @@ A3BE59,N340LS,US SOCOM,Dornier C-146A,D328,Mil,Special Ops,Covert,Wolfhound,Spec
 A3E533,N350EB,US Special Operations Command,B350 Super King Air,B350,Mil,Covert,ISR,SOCOM,Special Forces,https://en.wikipedia.org/wiki/United_States_Special_Operations_Command
 A41409,N362DD,USAF,PZL-M28 Skytuck,M28,Mil,Covert,Special Ops,STOL,Special Forces,https://en.wikipedia.org/wiki/Air_Force_Special_Operations_Command
 A44360,N374HK,General Atomics,MQ-9B SkyGuardian,Q9,Mil,UAV,Border Patrol,Uphold The Public Trust,UAV,https://w.wiki/3jtt
-A486EA,N931EF,US SOCOM,Dornier C-146A,D328,Mil,Special Ops,Covert,Wolfhound,Special Forces,https://w.wiki/4meC
+A486EA,N391EF,US SOCOM,Dornier C-146A,D328,Mil,Special Ops,Covert,Wolfhound,Special Forces,https://w.wiki/4meC
 A4B055,N40098,USAF,Cessna T-41 Mescalero,C172,Mil,Training Wheels,L-Plate,To Fly Fight And Win,USAF,https://www.airforce.com
 A4BBA7,403,Venezuelan Air Force,Cessna Citation II,C550,Mil,VIP Transport,Bolivarian Military Aviation,The Paladin Of The Sovereign Space,Other Air Forces,https://w.wiki/4n52
 A50EEF,AF223,Zambian Air Force,Cessna 208B-EX Caravan,C208,Mil,Military Transport,Utility,Defend And Support,Other Air Forces,https://w.wiki/4n6h
@@ -4239,7 +4239,7 @@ A6A1B9,N5261F,USAF,Cessna T-41 Mescalero,C172,Mil,Training Wheels,L-Plate,To Fly
 A6A519,6687,Philippine Air Force,Bell 412EP,B412,Mil,VIP Transport,Utility,Guardians Of Our Precious Skies,Other Air Forces,https://w.wiki/4n2S
 A6A70D,6689,Philippine Air Force,Bell 412EP,B412,Mil,VIP Transport,Utility,Guardians Of Our Precious Skies,Other Air Forces,https://w.wiki/4n2S
 A6C6CF,1304,Mexican Air Force,Bell 407GX,B407,Mil,Choppa,Military Transport,Honour Courage And Loyalty,Other Air Forces,https://w.wiki/4mmP
-A6D883,N550GA,Royal Australian Air Force,Gulfstream MC-55A Peregrine,GLF5,Mil,Eye In The Sky,Airborne Early Warning,AWACS,Other Air Forces,https://theaviationist.com/2025/01/27/australia-mc-55-peregrine-raaf-markings-tests/
+A6D883,N540GA,Royal Australian Air Force,Gulfstream MC-55A Peregrine,GLF5,Mil,Eye In The Sky,Airborne Early Warning,AWACS,Other Air Forces,https://theaviationist.com/2025/01/27/australia-mc-55-peregrine-raaf-markings-tests/
 A6DFF4,N542GD,Royal Australian Air Force,Gulfstream MC-55A Peregrine,GLF5,Mil,Eye In The Sky,Airborne Early Warning,AWACS,Other Air Forces,https://theaviationist.com/2025/01/27/australia-mc-55-peregrine-raaf-markings-tests/
 A6E762,166379,United States Navy,Gulfstream NC-37B,GLF5,Mil,Eye In The Sky,Airborne Early Warning,AWACS,Oxcart,https://www.twz.com/23448/behold-the-first-official-photo-of-the-navys-new-nc-37b-missile-tracking-bizjet
 A70773,N552GD,Israeli Air Force,Gulfstream G550,GLF5,Mil,Bizjet,VIP,Air Corps,Other Air Forces,https://w.wiki/4e3x
@@ -4668,7 +4668,7 @@ ADFED8,85-51271,United States Army,Beech C-12U Huron,BE20,Mil,Embassy Support,No
 ADFED9,85-51272,United States Army,Beech C-12U Huron,BE20,Mil,Embassy Support,Not So VIP,Light Cargo,Toy Soldiers,https://w.wiki/8p9A
 ADFEDB,86-00085,United States Army,Beech C-12T-2 Huron,BE20,Mil,Light Transport,Utility,Priority Air Transport,Toy Soldiers,https://w.wiki/8p9A
 ADFEDC,86-00086,United States Army,Beech C-12T-2 Huron,BE20,Mil,Light Transport,Utility,Priority Air Transport,Toy Soldiers,https://w.wiki/8p9A
-ADFEDE,86-60088,United States Army,Beech C-12U Huron,BE20,Mil,Embassy Support,Not So VIP,Light Cargo,Toy Soldiers,https://w.wiki/8p9A
+ADFEDE,86-00088,United States Army,Beech C-12U Huron,BE20,Mil,Embassy Support,Not So VIP,Light Cargo,Toy Soldiers,https://w.wiki/8p9A
 ADFEDF,62-3558,USAF,Boeing KC-135R,K35R,Mil,Air2Air,I Am Old,To Fly Fight And Win,USAF,https://w.wiki/8e5t
 ADFEE0,87-00160,United States Army,Beech C-12T-2 Huron,BE20,Mil,Light Transport,Utility,Priority Air Transport,Toy Soldiers,https://w.wiki/8p9A
 ADFEE1,87-70161,United States Army,Beech C-12U Huron,BE20,Mil,Light Transport,Utility,Priority Air Transport,Toy Soldiers,https://w.wiki/8p9A
@@ -4688,7 +4688,7 @@ ADFF62,69-7083,USAF,Northrop T-38C Talon,T38,Mil,Training Wheels,Bicycle Made Fo
 ADFF64,69-7087,USAF,Northrop T-38C Talon,T38,Mil,Training Wheels,Bicycle Made For Two,To Fly Fight And Win,USAF,https://w.wiki/7y3F
 ADFF66,70-1554,USAF,Northrop T-38C Talon,T38,Mil,Training Wheels,Bicycle Made For Two,To Fly Fight And Win,USAF,https://w.wiki/7y3F
 ADFF68,70-1951,USAF,Northrop T-38C Talon,T38,Mil,Training Wheels,Bicycle Made For Two,To Fly Fight And Win,USAF,https://w.wiki/7y3F
-ADFF6A,68-81??,USAF,Northrop T-38C Talon,T38,Mil,Training Wheels,Bicycle Made For Two,To Fly Fight And Win,USAF,https://w.wiki/7y3F
+ADFF6A,65-10348,USAF,Northrop T-38C Talon,T38,Mil,Training Wheels,Bicycle Made For Two,To Fly Fight And Win,USAF,https://w.wiki/7y3F
 ADFF6F,65-10417,USAF,Northrop T-38C Talon,T38,Mil,Training Wheels,Bicycle Made For Two,To Fly Fight And Win,USAF,https://w.wiki/7y3F
 ADFF72,66-4339,USAF,Northrop T-38C Talon,T38,Mil,Training Wheels,Bicycle Made For Two,To Fly Fight And Win,USAF,https://w.wiki/7y3F
 ADFF74,66-4362,USAF,Northrop T-38C Talon,T38,Mil,Training Wheels,Bicycle Made For Two,To Fly Fight And Win,USAF,https://w.wiki/7y3F
@@ -6681,7 +6681,7 @@ AE1795,00-3002,USAF,F-15E Eagle,F15,Mil,USAF,Multi Role,Strike Eagle,USAF,https:
 AE1796,91-0335,USAF,F-15E Eagle,F15,Mil,USAF,Multi Role,Strike Eagle,USAF,https://w.wiki/3qBi
 AE1797,91-0310,USAF,F-15E Eagle,F15,Mil,USAF,Multi Role,Strike Eagle,USAF,https://w.wiki/3qBi
 AE1798,91-0314,USAF,F-15E Eagle,F15,Mil,USAF,Multi Role,Strike Eagle,USAF,https://w.wiki/3qBi
-AE1799,Tactical,USAF,F-15E Eagle,F15,Mil,USAF,Multi Role,Strike Eagle,USAF,https://w.wiki/3qBi
+AE1799,01-2000,USAF,F-15E Eagle,F15,Mil,USAF,Multi Role,Strike Eagle,USAF,https://w.wiki/3qBi
 AE179A,91-0603,USAF,F-15E Eagle,F15,Mil,USAF,Multi Role,Strike Eagle,USAF,https://w.wiki/3qBi
 AE179B,91-0313,USAF,F-15E Eagle,F15,Mil,USAF,Multi Role,Strike Eagle,USAF,https://w.wiki/3qBi
 AE179C,91-0316,USAF,F-15E Eagle,F15,Mil,USAF,Multi Role,Strike Eagle,USAF,https://w.wiki/3qBi
@@ -7553,7 +7553,7 @@ AE2933,164409,United States Navy,Boeing E-6B Mercury,E6,Mil,Quarterback,Looking 
 AE2934,164410,United States Navy,Boeing E-6B Mercury,E6,Mil,Quarterback,Looking Glass,TACAMO,Distinctive,https://en.wikipedia.org/wiki/Boeing_E-6_Mercury
 AE2936,74-22424,USAF,Bell TH-1H Iroquois,UH1,Mil,Huey,Get To The Choppa,To Fly Fight And Win,USAF,https://youtu.be/M4nFSdNNFQw
 AE2937,74-22502,USAF,Bell TH-1H Iroquois,UH1,Mil,Huey,Get To The Choppa,To Fly Fight And Win,USAF,https://youtu.be/M4nFSdNNFQw
-AE2938,????,USAF,Bell TH-1H Iroquois,UH1,Mil,Huey,Get To The Choppa,To Fly Fight And Win,USAF,https://youtu.be/M4nFSdNNFQw
+AE2938,73-22067,USAF,Bell TH-1H Iroquois,UH1,Mil,Huey,Get To The Choppa,To Fly Fight And Win,USAF,https://youtu.be/M4nFSdNNFQw
 AE2939,74-22311,USAF,Bell TH-1H Iroquois,UH1,Mil,Huey,Get To The Choppa,To Fly Fight And Win,USAF,https://youtu.be/M4nFSdNNFQw
 AE293A,07-8613,USAF,Lockheed C-130J-30 Hercules,C30J,Mil,Cargo,Heavy Duty,To Fly Fight And Win,USAF,https://w.wiki/3kLg
 AE293B,07-8614,USAF,Lockheed C-130J-30 Hercules,C30J,Mil,Cargo,Heavy Duty,To Fly Fight And Win,USAF,https://w.wiki/3kLg
@@ -7774,7 +7774,7 @@ AE4B59,162009,United States Marine Corps,Sikorsky CH-53E Sea Stallion,H53S,Mil,C
 AE4B5A,162010,United States Marine Corps,Sikorsky CH-53E Sea Stallion,H53S,Mil,Chopper,Heavy Lift,Semper Fidelis,United States Marine Corps,https://www.marines.mil/
 AE4B5B,162011,United States Marine Corps,Sikorsky CH-53E Sea Stallion,H53S,Mil,Chopper,Heavy Lift,Semper Fidelis,United States Marine Corps,https://www.marines.mil/
 AE4B5C,162012,United States Marine Corps,Sikorsky CH-53E Sea Stallion,H53S,Mil,Chopper,Heavy Lift,Semper Fidelis,United States Marine Corps,https://www.marines.mil/
-AE4B5E,162487,United States Marine Corps,Sikorsky CH-53E Super Stallion,H53S,Mil,Chopper,Heavy Lift,Semper Fidelis,United States Marine Corps,https://www.marines.mil/
+AE4B5E,162478,United States Marine Corps,Sikorsky CH-53E Super Stallion,H53S,Mil,Chopper,Heavy Lift,Semper Fidelis,United States Marine Corps,https://www.marines.mil/
 AE4B5F,162479,United States Marine Corps,Sikorsky CH-53E Sea Stallion,H53S,Mil,Chopper,Heavy Lift,Semper Fidelis,United States Marine Corps,https://www.marines.mil/
 AE4B60,162480,United States Marine Corps,Sikorsky CH-53E Sea Stallion,H53S,Mil,Chopper,Heavy Lift,Semper Fidelis,United States Marine Corps,https://www.marines.mil/
 AE4B61,162481,United States Marine Corps,Sikorsky CH-53E Sea Stallion,H53S,Mil,Chopper,Heavy Lift,Semper Fidelis,United States Marine Corps,https://www.marines.mil/
@@ -7847,7 +7847,7 @@ AE4BE9,74-22442,USAF,Bell TH-1H Iroquois,UH1,Mil,Huey,Get To The Choppa,To Fly F
 AE4BEA,74-22428,USAF,Bell TH-1H Iroquois,UH1,Mil,Huey,Get To The Choppa,To Fly Fight And Win,USAF,https://youtu.be/M4nFSdNNFQw
 AE4BEB,72-21483,USAF,Bell TH-1H Iroquois,UH1,Mil,Huey,Get To The Choppa,To Fly Fight And Win,USAF,https://youtu.be/M4nFSdNNFQw
 AE4BEC,74-22463,USAF,Bell TH-1H Iroquois,UH1,Mil,Huey,Get To The Choppa,To Fly Fight And Win,USAF,https://youtu.be/M4nFSdNNFQw
-AE4BFC,????,United States Marine Corps,Bell MV-22B Osprey,V22,Mil,Tiltrotor,Nope Mobile,Semper Fidelis,United States Marine Corps,https://w.wiki/B3Lf
+AE4BFC,167916,United States Marine Corps,Bell MV-22B Osprey,V22,Mil,Tiltrotor,Nope Mobile,Semper Fidelis,United States Marine Corps,https://w.wiki/B3Lf
 AE4BFF,168008,US Marine Corps,Bell-Boeing MV-22B Osprey,V22,Mil,Tiltrotor,Whirlybird Plane Hybrid,Flying Troops,Distinctive,https://en.wikipedia.org/wiki/Bell_Boeing_V-22_Osprey
 AE4C00,167917,US Marine Corps,Bell-Boeing MV-22B Osprey,V22,Mil,Tiltrotor,Whirlybird Plane Hybrid,Flying Troops,Distinctive,https://en.wikipedia.org/wiki/Bell_Boeing_V-22_Osprey
 AE4C01,168015,United States Marine Corps,Bell MV-22B Osprey,V22,Mil,Tiltrotor,Nope Mobile,Semper Fidelis,United States Marine Corps,https://w.wiki/B3Lf
@@ -7876,7 +7876,7 @@ AE4D67,10-0214,USAF,Boeing C-17A Globemaster III,C17,Mil,Tactical Airlift,Globem
 AE4D68,10-0215,USAF,Boeing C-17A Globemaster III,C17,Mil,Tactical Airlift,Globemaster,To Fly Fight And Win,USAF,https://w.wiki/3k8v
 AE4D69,10-0216,USAF,Boeing C-17A Globemaster III,C17,Mil,Tactical Airlift,Globemaster,To Fly Fight And Win,USAF,https://w.wiki/3k8v
 AE4D6A,10-0217,USAF,Boeing C-17A Globemaster III,C17,Mil,Tactical Airlift,Globemaster,To Fly Fight And Win,USAF,https://w.wiki/3k8v
-AE4D98,????,United States Navy,Grumman E-2D Hawkeye,E2,Mil,Eye In The Sky,AWACS,Airborne Early Warning,Oxcart,https://w.wiki/6Su9
+AE4D98,168600,United States Navy,Grumman E-2D Hawkeye,E2,Mil,Eye In The Sky,AWACS,Airborne Early Warning,Oxcart,https://w.wiki/6Su9
 AE4D99,168276,United States Navy,Grumman E-2 Hawkeye,E2,Mil,Hawkeye,AEW,Eye In The Sky,Oxcart,https://en.wikipedia.org/wiki/Northrop_Grumman_E-2_Hawkeye
 AE4D9A,158574,United States Navy,Lockheed P-3 Orion,P3,Mil,One Ping Only Vasily,Eye In The Sky,Anti Submarine Warfare,Distinctive,https://en.wikipedia.org/wiki/Lockheed_P-3_Orion
 AE4D9B,08-00262,United States Army,DHC UV-18C Twin Otter,DHC6,Mil,Perfectly Serviceable Aircraft,Skydive,Golden Knights,Aerobatic Teams,https://w.wiki/4nFV
@@ -7912,7 +7912,7 @@ AE4E3C,????,United States Marine Corps,Bell MV-22B Osprey,V22,Mil,Tiltrotor,Nope
 AE4E3D,????,United States Marine Corps,Bell MV-22B Osprey,V22,Mil,Tiltrotor,Nope Mobile,Semper Fidelis,United States Marine Corps,https://w.wiki/B3Lf
 AE4E3E,????,United States Marine Corps,Bell MV-22B Osprey,V22,Mil,Tiltrotor,Nope Mobile,Semper Fidelis,United States Marine Corps,https://w.wiki/B3Lf
 AE4E3F,????,United States Marine Corps,Bell MV-22B Osprey,V22,Mil,Tiltrotor,Nope Mobile,Semper Fidelis,United States Marine Corps,https://w.wiki/B3Lf
-AE4E49,????,United States Marine Corps,Bell MV-22B Osprey,V22,Mil,Tiltrotor,Nope Mobile,Semper Fidelis,United States Marine Corps,https://w.wiki/B3Lf
+AE4E49,168030,United States Marine Corps,Bell MV-22B Osprey,V22,Mil,Tiltrotor,Nope Mobile,Semper Fidelis,United States Marine Corps,https://w.wiki/B3Lf
 AE4E4D,168214,US Marine Corps,Bell-Boeing MV-22B Osprey,V22,Mil,Tiltrotor,Whirlybird Plane Hybrid,Flying Troops,Distinctive,https://en.wikipedia.org/wiki/Bell_Boeing_V-22_Osprey
 AE4E4E,168215,US Marine Corps,Bell-Boeing MV-22B Osprey,V22,Mil,Tiltrotor,Whirlybird Plane Hybrid,Flying Troops,Distinctive,https://en.wikipedia.org/wiki/Bell_Boeing_V-22_Osprey
 AE4E4F,168216,US Marine Corps,Bell-Boeing MV-22B Osprey,V22,Mil,Tiltrotor,Whirlybird Plane Hybrid,Flying Troops,Distinctive,https://en.wikipedia.org/wiki/Bell_Boeing_V-22_Osprey
@@ -8138,7 +8138,7 @@ AE540C,11-0060,USAF,Bell CV-22B Osprey,V22,Mil,352nd Special Operations Wing,Til
 AE540D,11-0061,USAF,CV-22B Osprey,V22,Mil,Tiltrotor,Nope Mobile,To Fly Fight And Win,USAF,https://w.wiki/3ksn
 AE541A,09-2039,USAF,Northrop Grumman RQ-4 Global Hawk,Q4,Mil,UAV,Skynet,Uphold The Public Trust,UAV,https://en.wikipedia.org/wiki/Northrop_Grumman_RQ-4_Global_Hawk
 AE541B,09-2040,USAF,Northrop Grumman RQ-4 Global Hawk,Q4,Mil,UAV,Skynet,Uphold The Public Trust,UAV,https://en.wikipedia.org/wiki/Northrop_Grumman_RQ-4_Global_Hawk
-AE541D,Tactical,USAF,RQ-4 Global Hawk,Q4,Mil,UAV,Skynet,Uphold The Public Trust,UAV,https://w.wiki/D2b9
+AE541D,10-2042,USAF,RQ-4 Global Hawk,Q4,Mil,UAV,Skynet,Uphold The Public Trust,UAV,https://w.wiki/D2b9
 AE5420,11-2045,USAF,RQ-4 Global Hawk,Q4,Mil,UAV,Skynet,Uphold The Public Trust,UAV,https://w.wiki/D2b9
 AE5421,11-2046,USAF,Northrop Grumman RQ-4 Global Hawk,Q4,Mil,UAV,Skynet,Uphold The Public Trust,UAV,https://en.wikipedia.org/wiki/Northrop_Grumman_RQ-4_Global_Hawk
 AE5422,11-2047,USAF,RQ-4 Global Hawk,Q4,Mil,UAV,Skynet,Uphold The Public Trust,UAV,https://w.wiki/D2b9
@@ -8221,7 +8221,7 @@ AE570F,10-00258,United States Army,Beech C-12V Huron,BE20,Mil,Embassy Support,No
 AE5718,168980,United States Navy,Boeing C-40A Clipper,B737,Mil,Navy,Not a Bus,Clipper,United States Navy,https://w.wiki/7wDu
 AE5719,168981,United States Navy,Boeing C-40A Clipper,B737,Mil,Navy,Not a Bus,Clipper,United States Navy,https://w.wiki/7wDu
 AE571A,169036,United States Navy,Boeing C-40A Clipper,B737,Mil,Navy,Not a Bus,Clipper,United States Navy,https://w.wiki/7wDu
-AE571B,10-00258?,United States Army,Beechcraft C-12V Huron,BE20,Mil,Embassy Support,Not So VIP,Light Cargo,Toy Soldiers,https://w.wiki/8p9A
+AE571B,10-00258,United States Army,Beechcraft C-12V Huron,BE20,Mil,Embassy Support,Not So VIP,Light Cargo,Toy Soldiers,https://w.wiki/8p9A
 AE571C,12-0062,USAF,CV-22B Osprey,V22,Mil,Tiltrotor,Nope Mobile,To Fly Fight And Win,USAF,https://w.wiki/3ksn
 AE571D,12-0063,USAF,CV-22B Osprey,V22,Mil,Tiltrotor,Nope Mobile,To Fly Fight And Win,USAF,https://w.wiki/3ksn
 AE571E,12-0064,USAF,CV-22B Osprey,V22,Mil,Tiltrotor,Nope Mobile,To Fly Fight And Win,USAF,https://w.wiki/3ksn
@@ -8564,7 +8564,7 @@ AE5BA7,169060,United States Navy,Grumman E-2D Advanced Hawkeye,E2,Mil,Eye In The
 AE5BA8,169061,United States Navy,Grumman E-2 Hawkeye,E2,Mil,Hawkeye,AEW,Eye In The Sky,Oxcart,https://en.wikipedia.org/wiki/Northrop_Grumman_E-2_Hawkeye
 AE5BA9,169062,United States Navy,Grumman E-2D Hawkeye,E2,Mil,Hawkeye,AEW,Eye In The Sky,Oxcart,https://en.wikipedia.org/wiki/Northrop_Grumman_E-2_Hawkeye
 AE5BAA,169063,United States Navy,Grumman E-2D Hawkeye,E2,Mil,Hawkeye,AEW,Eye In The Sky,Oxcart,https://en.wikipedia.org/wiki/Northrop_Grumman_E-2_Hawkeye
-AE5BAB,??????,United States Navy,Grumman E-2D Hawkeye,E2,Mil,Eye In The Sky,AWACS,Airborne Early Warning,Oxcart,https://w.wiki/6Su9
+AE5BAB,169064,United States Navy,Grumman E-2D Hawkeye,E2,Mil,Eye In The Sky,AWACS,Airborne Early Warning,Oxcart,https://w.wiki/6Su9
 AE5BAE,13-20641,United States Army,Sikorsky UH-60M Black Hawk,H60,Mil,Get To The Choppa,Utility,Troop Transport,Toy Soldiers,https://w.wiki/3nxX
 AE5BBD,16-46012,USAF,Boeing KC-46A Pegasus,B762,Mil,Who's Thirsty?,Guzzoline,To Fly Fight And Win,USAF,https://w.wiki/8ocC
 AE5BBE,16-46013,USAF,Boeing KC-46A Pegasus,B762,Mil,Air2Air,Shiny,To Fly Fight And Win,USAF,https://w.wiki/8ocC
@@ -8579,7 +8579,7 @@ AE5BC6,16-46021,USAF,Boeing KC-46A Pegasus,B762,Mil,Air2Air,Shiny,To Fly Fight A
 AE5BC7,16-46022,USAF,Boeing KC-46A Pegasus,B762,Mil,Air2Air,Shiny,To Fly Fight And Win,USAF,https://w.wiki/8ocC
 AE5BC8,16-46023,USAF,Boeing KC-46A Pegasus,B762,Mil,Air2Air,Shiny,To Fly Fight And Win,USAF,https://w.wiki/8ocC
 AE5BD3,15-20792,United States Army,Sikorsky UH-60M Black Hawk,H60,Mil,Get To The Choppa,Utility,Troop Transport,Toy Soldiers,https://w.wiki/3nxX
-AE5BDA,15-27099,United States Army,Sikorsky UH-60M Black Hawk,H60,Mil,Get To The Choppa,Utility,Troop Transport,Toy Soldiers,https://w.wiki/3nxX
+AE5BDA,15-20799,United States Army,Sikorsky UH-60M Black Hawk,H60,Mil,Get To The Choppa,Utility,Troop Transport,Toy Soldiers,https://w.wiki/3nxX
 AE5BE2,13-02902,United States Army,Boeing-Vertol CH-47F Chinook,H47,Mil,Choppa,Wocka Wocka,Twin Rotor,Toy Soldiers,https://w.wiki/3kWt
 AE5BE3,13-02903,United States Army,Boeing-Vertol CH-47F Chinook,H47,Mil,Choppa,Wocka Wocka,Twin Rotor,Toy Soldiers,https://w.wiki/3kWt
 AE5BE4,13-02904,United States Army,Boeing-Vertol CH-47F Chinook,H47,Mil,Choppa,Wocka Wocka,Twin Rotor,Toy Soldiers,https://w.wiki/3kWt
@@ -8736,7 +8736,7 @@ AE5E12,17-46037,USAF,Boeing KC-46A Pegasus,B762,Mil,Air2Air,Shiny,To Fly Fight A
 AE5E13,17-46038,USAF,Boeing KC-46A Pegasus,B762,Mil,Air2Air,Shiny,To Fly Fight And Win,USAF,https://w.wiki/8ocC
 AE5E17,169349,United States Navy,Boeing P-8A Poseidon,P8,Mil,One Ping Only Vasily,Eye In The Sky,Anti Submarine Warfare,Distinctive,https://en.wikipedia.org/wiki/Boeing_P-8_Poseidon
 AE5E18,169426,United States Navy,Boeing P-8A Poseidon,P8,Mil,One Ping Only Vasily,Maritime Patrol,Eye In The Sky,United States Navy,https://w.wiki/3qBW
-AE5E48,??????,United States Navy,Grumman E-2D Hawkeye,E2,Mil,Eye In The Sky,AWACS,Airborne Early Warning,Oxcart,https://w.wiki/6Su9
+AE5E48,169066,United States Navy,Grumman E-2D Hawkeye,E2,Mil,Eye In The Sky,AWACS,Airborne Early Warning,Oxcart,https://w.wiki/6Su9
 AE5E49,169067,United States Navy,Grumman E-2 Hawkeye,E2,Mil,Hawkeye,AEW,Eye In The Sky,Oxcart,https://en.wikipedia.org/wiki/Northrop_Grumman_E-2_Hawkeye
 AE5E4A,169068,United States Navy,Northrop Grumman E-2 Hawkeye,E2,Mil,Hawkeye,AEW,Eye In The Sky,Oxcart,https://en.wikipedia.org/wiki/Northrop_Grumman_E-2_Hawkeye
 AE5E4B,169069,United States Navy,Grumman E-2 Hawkeye,E2,Mil,Hawkeye,AEW,Eye In The Sky,Oxcart,https://en.wikipedia.org/wiki/Northrop_Grumman_E-2_Hawkeye
@@ -8756,8 +8756,8 @@ AE5E58,169082,United States Navy,Grumman E-2 Hawkeye,E2,Mil,Hawkeye,AEW,Eye In T
 AE5E59,169083,United States Navy,Northrop Grumman E-2 Hawkeye,E2,Mil,Hawkeye,AEW,Eye In The Sky,Oxcart,https://en.wikipedia.org/wiki/Northrop_Grumman_E-2_Hawkeye
 AE5E5A,169084,United States Navy,Grumman E-2 Hawkeye,E2,Mil,Hawkeye,AEW,Eye In The Sky,Oxcart,https://en.wikipedia.org/wiki/Northrop_Grumman_E-2_Hawkeye
 AE5E5B,169085,United States Navy,Grumman E-2 Hawkeye,E2,Mil,Hawkeye,AEW,Eye In The Sky,Oxcart,https://en.wikipedia.org/wiki/Northrop_Grumman_E-2_Hawkeye
-AE5E76,169177,United States Marine Corps,Sikorsky S-92 VH-92A,S92,Mil,Marine One,POTUS,Semper Fidelis,United States Marine Corps,https://www.marines.mil/
-AE5E77,169178,United States Marine Corps,Sikorsky S-92 VH-92A,S92,Mil,Marine One,POTUS,Semper Fidelis,United States Marine Corps,https://www.marines.mil/
+AE5E76,169178,United States Marine Corps,Sikorsky S-92 VH-92A,S92,Mil,Marine One,POTUS,Semper Fidelis,United States Marine Corps,https://www.marines.mil/
+AE5E77,169177,United States Marine Corps,Sikorsky S-92 VH-92A,S92,Mil,Marine One,POTUS,Semper Fidelis,United States Marine Corps,https://www.marines.mil/
 AE5E79,169180,United States Marine Corps,Sikorsky S-92 VH-92A,S92,Mil,Marine One,POTUS,Semper Fidelis,United States Marine Corps,https://www.marines.mil/
 AE5E7A,16-01181,US Army,General Atomics MQ-1C Gray Eagle,Q1,Mil,UAV,Skynet,Uphold The Public Trust,UAV,https://en.wikipedia.org/wiki/General_Atomics_MQ-1C_Gray_Eagle
 AE5E7B,16-01182,US Army,General Atomics MQ-1C Gray Eagle,Q1,Mil,UAV,Skynet,Uphold The Public Trust,UAV,https://en.wikipedia.org/wiki/General_Atomics_MQ-1C_Gray_Eagle
@@ -9010,8 +9010,8 @@ AE61DF,761578,United States Navy,Northrop F-5N Tiger II,F5,Mil,Aggressor Squadro
 AE61E0,761579,United States Marine Corps,Northrop F-5N Tiger II,F5,Mil,Aggressor Squadron,Callsign Viper,Broke The Hard Deck,United States Marine Corps,https://w.wiki/6Qi9
 AE61E2,761583,United States Navy,Northrop F-5N Tiger II,F5,Mil,Aggressor Squadron,Callsign Viper,Broke The Hard Deck,United States Navy,https://w.wiki/6Qi9
 AE61E3,810834,United States Navy,Northrop F-5N Tiger II,F5,Mil,Aggressor Squadron,Callsign Viper,Broke The Hard Deck,United States Navy,https://w.wiki/6Qi9
-AE61E5,761586,United States Navy,Northrop F-5N Tiger II,F5,Mil,Aggressor Squadron,Callsign Viper,Broke The Hard Deck,United States Navy,https://w.wiki/6Qi9
-AE61E6,????,United States Marine Corps,Northrop F-5N Tiger II,F5,Mil,Aggressor Squadron,Callsign Viper,Broke The Hard Deck,United States Marine Corps,https://w.wiki/6Qi9
+AE61E5,761580,United States Navy,Northrop F-5N Tiger II,F5,Mil,Aggressor Squadron,Callsign Viper,Broke The Hard Deck,United States Navy,https://w.wiki/6Qi9
+AE61E6,761586,United States Marine Corps,Northrop F-5N Tiger II,F5,Mil,Aggressor Squadron,Callsign Viper,Broke The Hard Deck,United States Marine Corps,https://w.wiki/6Qi9
 AE61F6,17-5872,USAF,Lockheed AC-130J Hercules,C30J,Mil,Commando II,Special Ops,Exfiltration,Special Forces,https://w.wiki/8pAV
 AE61F7,16-5873,USAF,Lockheed HC-130J Hercules,C30J,Mil,Combat King II,Search And Rescue,Air2Air,USAF,https://w.wiki/Diw$
 AE61F8,17-5875,USAF,Lockheed MC-130J Hercules,C30J,Mil,Commando II,Special Ops,Exfiltration,Special Forces,https://w.wiki/8pAV
@@ -9081,9 +9081,9 @@ AE6275,163625,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Traini
 AE6278,163630,United States Navy,McDonnell Douglas T-45c Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
 AE627A,163633,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
 AE627D,163637,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
-AE6280,????,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
+AE6280,163644,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
 AE6284,163647,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
-AE6285,????,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
+AE6285,163648,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
 AE6289,163652,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
 AE628B,163654,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
 AE628E,163657,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
@@ -9109,14 +9109,14 @@ AE62B5,165464,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Traini
 AE62B6,165465,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
 AE62B9,165468,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
 AE62BF,165474,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
-AE62C0,????,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
+AE62C0,165477,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
 AE62C2,165478,UUnited States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
 AE62C3,165479,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
 AE62C4,165480,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
 AE62C5,165481,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
 AE62C6,165482,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
 AE62C7,165483,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
-AE62C8,????,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
+AE62C8,165484,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
 AE62C9,165485,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
 AE62CA,165488,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
 AE62CB,165489,United States Navy,McDonnell Douglas T-45C Goshawk,HAWK,Mil,Training Wheels,Bicycle Made For Two,L-Plate,United States Navy,https://w.wiki/6iuV
@@ -9510,9 +9510,9 @@ AE6BBB,169474,US Marine Corps,Bell-Boeing MV-22B Osprey,V22,Mil,Tiltrotor,Whirly
 AE6BBC,169475,US Marine Corps,Bell-Boeing MV-22B Osprey,V22,Mil,Tiltrotor,Whirlybird Plane Hybrid,Flying Troops,Distinctive,https://en.wikipedia.org/wiki/Bell_Boeing_V-22_Osprey
 AE6BBD,169476,US Marine Corps,Bell-Boeing MV-22B Osprey,V22,Mil,Tiltrotor,Whirlybird Plane Hybrid,Flying Troops,Distinctive,https://en.wikipedia.org/wiki/Bell_Boeing_V-22_Osprey
 AE6BC6,13-20582,United States Army,Sikorsky MH-60M Black Hawk,H60,Mil,Get To The Choppa,Special Ops,Night Stalkers,Toy Soldiers,https://w.wiki/3nxX
-AE6BD0,85-0069,USAF,Rockwell B-1B Lancer,B1,Mil,Cold Warrior,Strategic Bomber,Bone,USAF,https://w.wiki/3kLm
+AE6BD0,85-0059,USAF,Rockwell B-1B Lancer,B1,Mil,Cold Warrior,Strategic Bomber,Bone,USAF,https://w.wiki/3kLm
 AE6BD1,85-0060,USAF,Rockwell B-1B Lancer,B1,Mil,Cold Warrior,Strategic Bomber,Bone,USAF,https://w.wiki/3kLm
-AE6BD2,????,USAF,Rockwell B-1B Lancer,B1,Mil,Cold Warrior,Strategic Bomber,Bone,USAF,https://w.wiki/3kLm
+AE6BD2,85-0061,USAF,Rockwell B-1B Lancer,B1,Mil,Cold Warrior,Strategic Bomber,Bone,USAF,https://w.wiki/3kLm
 AE6BD3,85-0064,USAF,Rockwell B-1B Lancer,B1,Mil,Cold Warrior,Eliminator,Bone,USAF,https://w.wiki/3kLm
 AE6BD4,85-0068,USAF,Rockwell B-1B Lancer,B1,Mil,Cold Warrior,Strategic Bomber,Bone,USAF,https://en.wikipedia.org/wiki/Rockwell_B-1_Lancer
 AE6BD6,85-0072,USAF,Rockwell B-1B Lancer,B1,Mil,Cold Warrior,Polarized,Bone,USAF,https://w.wiki/3kLm
@@ -9522,9 +9522,9 @@ AE6BDA,85-0079,USAF,Rockwell B-1B Lancer,B1,Mil,Cold Warrior,Strategic Bomber,Bo
 AE6BDC,85-0081,USAF,Rockwell B-1B Lancer,B1,Mil,Cold Warrior,Strategic Bomber,Bone,USAF,https://w.wiki/3kLm
 AE6BDE,85-0084,USAF,Rockwell B-1 Lancer,B1,Mil,Cold Warrior,Strategic Bomber,Bone,USAF,https://en.wikipedia.org/wiki/Rockwell_B-1_Lancer
 AE6BDF,????,USAF,Rockwell B-1B Lancer,B1,Mil,Cold Warrior,Strategic Bomber,Bone,USAF,https://w.wiki/3kLm
-AE6BE1,????,USAF,Rockwell B-1B Lancer,B1,Mil,Cold Warrior,Strategic Bomber,Bone,USAF,https://w.wiki/3kLm
-AE6BE5,????,USAF,Rockwell B-1B Lancer,B1,Mil,Cold Warrior,Strategic Bomber,Bone,USAF,https://w.wiki/3kLm
-AE6BE7,????,USAF,Rockwell B-1B Lancer,B1,Mil,Cold Warrior,Strategic Bomber,Bone,USAF,https://w.wiki/3kLm
+AE6BE1,85-0088,USAF,Rockwell B-1B Lancer,B1,Mil,Cold Warrior,Strategic Bomber,Bone,USAF,https://w.wiki/3kLm
+AE6BE5,86-0094,USAF,Rockwell B-1B Lancer,B1,Mil,Cold Warrior,Strategic Bomber,Bone,USAF,https://w.wiki/3kLm
+AE6BE7,86-0097,USAF,Rockwell B-1B Lancer,B1,Mil,Cold Warrior,Strategic Bomber,Bone,USAF,https://w.wiki/3kLm
 AE6BE8,86-0098,USAF,Rockwell B-1B Lancer,B1,Mil,Cold Warrior,Strategic Bomber,Bone,USAF,https://w.wiki/3kLm
 AE6BEB,86-0102,USAF,Rockwell B-1B Lancer,B1,Mil,Cold Warrior,Bad Moon Rising,Bone,USAF,https://w.wiki/3kLm
 AE6BEC,86-0103,USAF,Rockwell B-1B Lancer,B1,Mil,Cold Warrior,Strategic Bomber,Bone,USAF,https://w.wiki/3kLm
@@ -9646,7 +9646,7 @@ AE73F0,170197,United States Navy,Agusta Philadelphia TH-73A Thrasher,A119,Mil,Ch
 AE73F1,170198,United States Navy,Agusta Philadelphia TH-73A Thrasher,A119,Mil,Chopper,Training Wheels,In The Navy,United States Navy,http://tinyurl.com/th73thrasher
 AE73F2,170199,United States Navy,Agusta Philadelphia TH-73A Thrasher,A119,Mil,Chopper,Training Wheels,In The Navy,United States Navy,https://w.wiki/CkJD
 AE73F3,170200,United States Navy,Agusta Philadelphia TH-73A Thrasher,A119,Mil,Chopper,Training Wheels,In The Navy,United States Navy,https://w.wiki/CkJD
-AE73F6,????,United States Navy,Agusta Philadelphia TH-73A Thrasher,A119,Mil,Chopper,Training Wheels,In The Navy,United States Navy,https://w.wiki/CkJD
+AE73F6,170203,United States Navy,Agusta Philadelphia TH-73A Thrasher,A119,Mil,Chopper,Training Wheels,In The Navy,United States Navy,https://w.wiki/CkJD
 AE73F7,170204,United States Navy,Agusta Philadelphia TH-73A Thrasher,A119,Mil,Chopper,Training Wheels,In The Navy,United States Navy,https://w.wiki/CkJD
 AE73F8,170205,United States Navy,Agusta Philadelphia TH-73A Thrasher,A119,Mil,Chopper,Training Wheels,In The Navy,United States Navy,https://w.wiki/CkJD
 AE73F9,170206,United States Navy,Agusta Philadelphia TH-73A Thrasher,A119,Mil,Chopper,Training Wheels,In The Navy,United States Navy,https://w.wiki/CkJD
@@ -9757,9 +9757,9 @@ AE77D2,23-21261,United States Army,Sikorsky HH-60M Black Hawk,H60,Mil,Get To The
 AE77FB,21-14515,USAF,Sikorsky HH-60W Jolly Green II,H60,Mil,Combat Search and Rescue,That Others May Live,Pararescue,USAF,https://w.wiki/DKSB
 AE77FE,21-14518,USAF,Sikorsky HH-60W Jolly Green II,H60,Mil,Combat Search and Rescue,That Others May Live,Pararescue,USAF,https://w.wiki/DKSB
 AE7811,169602,United States Navy,Northrop Grumman MQ-4C Triton,Q4,Mil,UAV,Skynet,Uphold The Public Trust,UAV,https://en.wikipedia.org/wiki/Northrop_Grumman_RQ-4_Global_Hawk
-AE7812,????,United States Navy,Northrop Grumman MQ-4C Triton,Q4,Mil,UAV,Skynet,Uphold The Public Trust,UAV,https://w.wiki/6XYA
+AE7812,169659,United States Navy,Northrop Grumman MQ-4C Triton,Q4,Mil,UAV,Skynet,Uphold The Public Trust,UAV,https://w.wiki/6XYA
 AE7813,169660,United States Navy,Northrop Grumman MQ-4C Triton,Q4,Mil,UAV,Skynet,Uphold The Public Trust,UAV,https://en.wikipedia.org/wiki/Northrop_Grumman_RQ-4_Global_Hawk
-AE7814,????,United States Navy,Northrop Grumman MQ-4C Triton,Q4,Mil,UAV,Skynet,Uphold The Public Trust,UAV,https://w.wiki/6XYA
+AE7814,169661,United States Navy,Northrop Grumman MQ-4C Triton,Q4,Mil,UAV,Skynet,Uphold The Public Trust,UAV,https://w.wiki/6XYA
 AE7815,169804,United States Navy,Northrop Grumman MQ-4C Triton,Q4,Mil,UAV,Skynet,Uphold The Public Trust,UAV,https://en.wikipedia.org/wiki/Northrop_Grumman_RQ-4_Global_Hawk
 AE7816,169805,United States Navy,Northrop Grumman MQ-4C Triton,Q4,Mil,UAV,Skynet,Uphold The Public Trust,UAV,https://en.wikipedia.org/wiki/Northrop_Grumman_RQ-4_Global_Hawk
 AE7817,169806,United States Navy,Northrop Grumman MQ-4C Triton,Q4,Mil,UAV,Skynet,Uphold The Public Trust,UAV,https://en.wikipedia.org/wiki/Northrop_Grumman_RQ-4_Global_Hawk
@@ -9795,7 +9795,7 @@ AF351F,13-5067,USAF,F-35 Lightning II,F35,Mil,Foutje Bedankt,Fighter,To Fly Figh
 AF384C,170744,United States Navy,Textron T-54A Marlin II,BE20,Mil,Advanced Turbo Trainer,L-Plate,Bicycle Made for Several,United States Navy,https://w.wiki/DKS8
 AF3BC9,22-1008,USAF,Boeing MH-139A Grey Wolf,A139,Mil,Get To The Choppa,ICBM Silo Security Patrol,To Fly Fight And Win,USAF,https://w.wiki/Dst$
 AF3BCF,21-0079,USAF,Bell-Boeing CV-22B Osprey,V22,Mil,Tiltrotor,Whirlybird Plane Hybrid,Flying Troops,Distinctive,https://en.wikipedia.org/wiki/Bell_Boeing_V-22_Osprey
-AF3BDD,????,United States Navy,Beech UC-12M Huron,BE20,Mil,Mission Support,Maritime Patrol,In The Navy,United States Navy,https://w.wiki/8o8J
+AF3BDD,170758,United States Navy,Beech UC-12M Huron,BE20,Mil,Mission Support,Maritime Patrol,In The Navy,United States Navy,https://w.wiki/8o8J
 AF3C4E,170291,United States Marine Corps,Sikorsky CH-53K King Stallion,H53S,Mil,Chopper,Heavy Lift,Semper Fidelis,United States Marine Corps,https://www.marines.mil/
 AF3C53,A57-001,Australian Air Force,Northrop Grumman MQ-4C Triton,Q4,Mil,UAV,Skynet,G'day,UAV,https://w.wiki/6XYA
 AF3C5F,18-20984,United States Army,Sikorsky UH-60M Black Hawk,H60,Mil,Get To The Choppa,Utility,Troop Transport,Toy Soldiers,https://w.wiki/3nxX
