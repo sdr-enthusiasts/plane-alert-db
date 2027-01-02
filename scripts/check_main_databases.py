@@ -3,6 +3,7 @@ valid CSVs.
 """
 
 import logging
+import re
 import sys
 
 import pandas as pd
@@ -13,6 +14,7 @@ logging.basicConfig(
 
 MAIN_DATABASE_NAME = "plane-alert-db.csv"
 PLANE_IMAGES_DATABASE_NAME = "plane_images.csv"
+ICAO_HEX_RE = re.compile(r"[0-9A-F]{6}")
 
 
 def is_valid_url(url, allow_nans=False):
@@ -32,19 +34,16 @@ def is_valid_url(url, allow_nans=False):
 
 
 def is_hex(string):
-    """Check if a string is a hexadecimal string.
+    """Check if a string is a valid 6-character uppercase hexadecimal ICAO code.
 
     Args:
         string (str): The string to check.
 
     Returns:
-        boolean: True if the string is a hexadecimal string, False otherwise.
+        boolean: True if the string is a 6-character uppercase hexadecimal string,
+            False otherwise.
     """
-    try:
-        int(string, 16)
-        return True
-    except ValueError:
-        return False
+    return isinstance(string, str) and bool(ICAO_HEX_RE.fullmatch(string))
 
 
 def contains_duplicate_ICAOs(df):
@@ -115,24 +114,26 @@ def contains_bad_links(df, allow_nans=False):
 
 
 def contains_valid_ICAO_hexes(df):
-    """Check if all the values in the '$ICAO' data series are hexadecimal strings.
+    """Check if all values in the '$ICAO' column are valid 6-character uppercase
+    hexadecimal strings.
 
     Args:
-        df (pandas.Series): The '$ICAO' data series to check.
+        df (pandas.DataFrame): The database to check.
 
     Raises:
-        Exception: When the data series has invalid hexadecimal values.
+        SystemExit: When the database has invalid '$ICAO' values.
     """
     invalid_hexes = df[~df["$ICAO"].apply(is_hex).astype(bool)]["$ICAO"]
     if len(invalid_hexes) > 0:
         db_name = df.name if hasattr(df, "name") else "database"
         error_strings = (
-            ["value", "is", "a hexadecimal"]
+            ["value", "is", "a valid 6-character uppercase hexadecimal"]
             if invalid_hexes.shape[0] == 1
-            else ["values", "are", "hexadecimals"]
+            else ["values", "are", "valid 6-character uppercase hexadecimals"]
         )
         logging.error(
-            f"The '{db_name}' database contains non-hexadecimal '$ICAO' values."
+            f"The '{db_name}' database contains invalid '$ICAO' values "
+            "(expected 6-character uppercase hexadecimal)."
         )
         sys.stdout.write(
             f"The {db_name} database has '{invalid_hexes.shape[0]}' '$ICAO' "
@@ -148,7 +149,7 @@ if __name__ == "__main__":
     ##########################################
     logging.info("Checking the main database...")
     try:
-        main_df = pd.read_csv(MAIN_DATABASE_NAME)
+        main_df = pd.read_csv(MAIN_DATABASE_NAME, dtype={"$ICAO": str})
         main_df.name = MAIN_DATABASE_NAME
     except Exception as e:
         logging.error(f"The '{MAIN_DATABASE_NAME}' database is not a valid CSV.")
@@ -171,7 +172,7 @@ if __name__ == "__main__":
     ##########################################
     logging.info("Checking the 'plane_images.csv' database...")
     try:
-        images_df = pd.read_csv(PLANE_IMAGES_DATABASE_NAME)
+        images_df = pd.read_csv(PLANE_IMAGES_DATABASE_NAME, dtype={"$ICAO": str})
         images_df.name = PLANE_IMAGES_DATABASE_NAME
     except Exception as e:
         logging.error(
@@ -184,6 +185,7 @@ if __name__ == "__main__":
 
     # Perform database checks.
     contains_duplicate_ICAOs(images_df)
+    contains_valid_ICAO_hexes(images_df)
     bad_links = pd.DataFrame()
     for col in images_df.columns:  # Check all link columns for bad links.
         if col != "$ICAO":
